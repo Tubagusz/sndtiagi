@@ -1,0 +1,2885 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+<name>Homepass Boundaries</name>
+  <Style id="polyStyle">
+    <LineStyle><color>ff0000ff</color><width>2</width></LineStyle>
+    <PolyStyle><color>4d0000ff</color></PolyStyle>
+  </Style>
+  <Style id="hpStyle">
+    <IconStyle>
+      <color>ff00ff00</color>
+      <scale>0.8</scale>
+      <Icon><href>http://maps.google.com/mapfiles/kml/shapes/homegardenbusiness.png</href></Icon>
+    </IconStyle>
+  </Style>
+<Folder><name>Boundaries</name>
+<Folder><name>Boundary 1</name>
+<Placemark>
+<name>Boundary 1 Area</name>
+<styleUrl>#polyStyle</styleUrl>
+<Polygon><outerBoundaryIs><LinearRing><coordinates>
+105.99559234106178,-5.924917467203563,0 105.99565030487186,-5.924531278029803,0 105.99576373769631,-5.924423496177445,0 105.99600700163712,-5.924266755325451,0 105.99625461736812,-5.924109519489017,0 105.99643172757403,-5.924068621403598,0 105.9964798557571,-5.924184258514054,0 105.99616148261521,-5.926146018947526,0 105.99591253207689,-5.926173248372978,0 105.99561977954548,-5.9250569297407685,0 105.99559234106178,-5.924917467203563,0
+</coordinates></LinearRing></outerBoundaryIs></Polygon>
+</Placemark>
+<Placemark>
+<name>ruko 2</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9956282498762,-5.924905675577823,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 1</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9956531939523,-5.925032459702555,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 3</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.995680944249,-5.924554594510768,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 4</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9957840649985,-5.924456611008624,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 5</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9960052140356,-5.924314119324994,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 19</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9958531098397,-5.925682232551683,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 180</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9961276817919,-5.925677522763473,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 181</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9963360692243,-5.924299187057889,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 6</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9962303192456,-5.924171177655508,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 182</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9964350814174,-5.924239122223724,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 7</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9963913285237,-5.924133997577854,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 20</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9959203425797,-5.92594893021959,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 179</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9960009998069,-5.925973591906812,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 178</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9960756696469,-5.925964005219986,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 21</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9959193326172,-5.926047294822745,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 176</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9961456512884,-5.926022540799607,0</coordinates></Point>
+</Placemark>
+</Folder>
+<Folder><name>Boundary 2</name>
+<Placemark>
+<name>Boundary 2 Area</name>
+<styleUrl>#polyStyle</styleUrl>
+<Polygon><outerBoundaryIs><LinearRing><coordinates>
+105.99592507758142,-5.926114919825074,0 105.9960058596748,-5.9260659859266225,0 105.9962695469857,-5.9261566010763245,0 105.99682831887642,-5.9266900297995475,0 105.99665331344967,-5.92671593687959,0 105.99658969023804,-5.926723796886448,0 105.99615176661982,-5.926418744704278,0 105.99609994651105,-5.926368769370041,0 105.99592507758142,-5.926114919825074,0
+</coordinates></LinearRing></outerBoundaryIs></Polygon>
+</Placemark>
+<Placemark>
+<name>ruko 22</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9959605650733,-5.926141458755384,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 177</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.99603400334,-5.926096973393156,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 23</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9960711351472,-5.926283576471936,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 173</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9961984556752,-5.926261883774719,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 24</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9961195368275,-5.92637223106899,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 174</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.996246603021,-5.926238172650739,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 175</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9962737190772,-5.926179350801976,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 25</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9961666460173,-5.926417663191025,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 172</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9962726337138,-5.926355001201363,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 171</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9964012261827,-5.926446801292558,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 170</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9965201389572,-5.926589559397968,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 169</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9965647583975,-5.926694983356634,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 167</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9966100453214,-5.926647878116609,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 168</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9966225976808,-5.926687837895853,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 166</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9967020457056,-5.92661844957833,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 165</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9967816935233,-5.926664286004906,0</coordinates></Point>
+</Placemark>
+</Folder>
+<Folder><name>Boundary 3</name>
+<Placemark>
+<name>Boundary 3 Area</name>
+<styleUrl>#polyStyle</styleUrl>
+<Polygon><outerBoundaryIs><LinearRing><coordinates>
+105.99640766862296,-5.928006868801505,0 105.99642370270674,-5.927712306062476,0 105.99643520450805,-5.927646413179479,0 105.99664191381206,-5.927726282439916,0 105.99669996279096,-5.9280386578412365,0 105.99659982435519,-5.928220297729991,0 105.99651163039582,-5.9283305326065525,0 105.99642589345135,-5.928220563428836,0 105.99640766862296,-5.928006868801505,0
+</coordinates></LinearRing></outerBoundaryIs></Polygon>
+</Placemark>
+<Placemark>
+<name>ruko 32</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.99641771921,-5.9280051298433,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 238</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9964668969385,-5.927960869242555,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 33</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9964554780321,-5.928079649939892,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 31</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9964343675542,-5.92789881242956,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 240</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.996500070147,-5.928143856259965,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 237</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9965835694189,-5.927998251927589,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 239</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9965213434067,-5.927858592669984,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 30</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9964369391699,-5.927816327819249,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 34</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9964342872358,-5.928199397686328,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 210</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9966473264684,-5.927899395509512,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 241</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9965924062393,-5.928199156141924,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 236</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9966834411809,-5.928034028970329,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 29</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9964322956498,-5.927737345535092,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 278</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9965122299126,-5.92829936966607,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 28</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9964427518328,-5.927677442914185,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 209</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9966306693819,-5.927750051332764,0</coordinates></Point>
+</Placemark>
+</Folder>
+<Folder><name>Boundary 4</name>
+<Placemark>
+<name>Boundary 4 Area</name>
+<styleUrl>#polyStyle</styleUrl>
+<Polygon><outerBoundaryIs><LinearRing><coordinates>
+105.99642014633422,-5.92836379266666,0 105.9968025419839,-5.9280551953434095,0 105.99689503250168,-5.9281185256231,0 105.99694731103877,-5.928306781434413,0 105.9966848024149,-5.928777415665448,0 105.99658379447195,-5.9286890434805875,0 105.99648158545602,-5.928593721137952,0 105.99643905291101,-5.928505087251261,0 105.99643061550863,-5.928442606857894,0 105.99642014633422,-5.92836379266666,0
+</coordinates></LinearRing></outerBoundaryIs></Polygon>
+</Placemark>
+<Placemark>
+<name>ruko 35</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9964393742697,-5.928369631408689,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 36</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.996448891701,-5.928441280673447,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 37</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9964565620668,-5.928498081031052,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 277</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9966095371901,-5.928309749712707,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 38</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9964952280168,-5.928578657291681,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 39</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9965476559639,-5.928622513540235,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 242</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9966943592475,-5.928235614974996,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>RR 1</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.996742316313,-5.928449866189271,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 40</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.996588145304,-5.928665313966804,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 243</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9968087305261,-5.928283369772526,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>RR 2</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9967469127917,-5.928611476421331,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 41</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9966498508626,-5.928708167427027,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 235</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9967870066785,-5.928089088387551,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 42</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9966799707067,-5.928745652316677,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 244</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9969186149102,-5.928317803015736,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 280</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9968710889674,-5.928146661369088,0</coordinates></Point>
+</Placemark>
+</Folder>
+<Folder><name>Boundary 5</name>
+<Placemark>
+<name>Boundary 5 Area</name>
+<styleUrl>#polyStyle</styleUrl>
+<Polygon><outerBoundaryIs><LinearRing><coordinates>
+105.99642907821114,-5.9275997819538775,0 105.99645518385762,-5.927507022183529,0 105.9966092318052,-5.927387807384867,0 105.99676990604617,-5.927366385043181,0 105.9968382133755,-5.92746830750775,0 105.99678542471956,-5.927721823637026,0 105.99664746492451,-5.927685959708796,0 105.99642907821114,-5.9275997819538775,0
+</coordinates></LinearRing></outerBoundaryIs></Polygon>
+</Placemark>
+<Placemark>
+<name>ruko 27</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9964489607496,-5.927593789924551,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 26</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9964726931555,-5.927509462860598,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 207</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9966440592657,-5.927608668720614,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 206</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9966522066803,-5.927537090245138,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 208</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9966474941254,-5.927672133338114,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 205</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9966127367442,-5.927401085770906,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 151</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9967616027407,-5.92762891820297,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 154</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9967777110173,-5.927528290335817,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 153</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9967863702625,-5.927568779516795,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 150</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9967729121209,-5.927704736909232,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 152</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9967935525059,-5.927605122591224,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 155</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.996779733271,-5.927492875826012,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 156</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9967711852194,-5.927454761534348,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 157</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9967623577546,-5.927421250889286,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 158</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.996758804236,-5.927381610914827,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 56</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9968209018081,-5.927474267700799,0</coordinates></Point>
+</Placemark>
+</Folder>
+<Folder><name>Boundary 6</name>
+<Placemark>
+<name>Boundary 6 Area</name>
+<styleUrl>#polyStyle</styleUrl>
+<Polygon><outerBoundaryIs><LinearRing><coordinates>
+105.99657265526623,-5.927235183375792,0 105.99672321333236,-5.926909565406006,0 105.9968857755808,-5.927044818631453,0 105.99695245831327,-5.927272116293846,0 105.99681405741624,-5.927430273309206,0 105.99657265526623,-5.927235183375792,0
+</coordinates></LinearRing></outerBoundaryIs></Polygon>
+</Placemark>
+<Placemark>
+<name>rumah 204</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9965923804222,-5.927230020469199,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 161</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9967674396642,-5.927239589768175,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 160</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9967590669231,-5.927296129488105,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 159</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9967585809057,-5.92732867620811,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 162</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9967891737341,-5.927176989133824,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 163</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9967954357294,-5.927131236930232,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 53</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9968410890377,-5.927298134828158,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 54</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9968194643691,-5.927354144750277,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 52</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9968520589134,-5.927240380855115,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 51</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9968560215926,-5.927173525457438,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 164</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9968290227467,-5.927093370401738,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 55</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9968118369222,-5.92740737495412,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 50</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9968633719886,-5.927116768918347,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Ti</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9967292513914,-5.926934004133029,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 49</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9968770352536,-5.927056961610708,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 45</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9969376559195,-5.927263595849247,0</coordinates></Point>
+</Placemark>
+</Folder>
+<Folder><name>Boundary 7</name>
+<Placemark>
+<name>Boundary 7 Area</name>
+<styleUrl>#polyStyle</styleUrl>
+<Polygon><outerBoundaryIs><LinearRing><coordinates>
+105.9966987507886,-5.928781328912006,0 105.99692031127577,-5.92841316255389,0 105.99702978581381,-5.928338622300902,0 105.99722038601612,-5.928577562427474,0 105.99725541761414,-5.928674991811379,0 105.99706689134645,-5.929033503545243,0 105.99697205844586,-5.9289814178281475,0 105.9968877616524,-5.928934833913452,0 105.99682250840863,-5.928886934264006,0 105.9966987507886,-5.928781328912006,0
+</coordinates></LinearRing></outerBoundaryIs></Polygon>
+</Placemark>
+<Placemark>
+<name>ruko 43</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9967248630539,-5.928777191511485,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 44</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9967761345991,-5.928813948877937,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 45</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9968373699812,-5.92887319637694,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 279</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9969077470343,-5.92871641585959,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 46</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9968966911119,-5.9289167415128,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 263</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9968908186831,-5.928581344070163,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 47</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9969733245605,-5.92895909052616,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 262</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9970301454795,-5.928583107027592,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 264</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9970794420603,-5.928613476833962,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 260</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9969262816786,-5.928442494822289,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 48</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9970595362883,-5.929006441178065,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 261</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9970137629259,-5.928470259848535,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah  265</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9971671281368,-5.928645733672163,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 245</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9970258039859,-5.928374730955936,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 266</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9971990768971,-5.92859194925282,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 281</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9972309238044,-5.928680521420006,0</coordinates></Point>
+</Placemark>
+</Folder>
+<Folder><name>Boundary 8</name>
+<Placemark>
+<name>Boundary 8 Area</name>
+<styleUrl>#polyStyle</styleUrl>
+<Polygon><outerBoundaryIs><LinearRing><coordinates>
+105.99672491710639,-5.927904753670963,0 105.99683437190382,-5.927566316988119,0 105.99701291795908,-5.9276665045017385,0 105.99708352257767,-5.927900200789528,0 105.99698138731709,-5.9280464958188634,0 105.99689103197817,-5.928003811006797,0 105.99672491710639,-5.927904753670963,0
+</coordinates></LinearRing></outerBoundaryIs></Polygon>
+</Placemark>
+<Placemark>
+<name>rumah 211</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9967427753822,-5.927899595500512,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 212</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9968204965417,-5.927918230245418,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 212</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.996893788902,-5.927989647623997,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 149</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9968371050375,-5.927739356247009,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 148</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9968963731723,-5.927790172681636,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 147</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9969491573654,-5.927849284857735,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 146</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9969778394022,-5.927908531705344,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 60</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9968984035165,-5.927692831839182,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 59</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9968414219016,-5.927658401436341,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 213</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9969759301192,-5.928028451998603,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 61</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9969856258123,-5.927770870402227,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 145</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9970309600997,-5.927944647506696,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 62</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.997034775605,-5.927831898377884,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 58</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9968422797435,-5.927591925788835,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 63</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9970687803561,-5.92789545651739,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 38</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9970045943392,-5.927683005346672,0</coordinates></Point>
+</Placemark>
+</Folder>
+<Folder><name>Boundary 9</name>
+<Placemark>
+<name>Boundary 9 Area</name>
+<styleUrl>#polyStyle</styleUrl>
+<Polygon><outerBoundaryIs><LinearRing><coordinates>
+105.99677330844601,-5.923887264609979,0 105.99740488154981,-5.923437493867485,0 105.99757213979207,-5.923635011193355,0 105.9976296781128,-5.923737850595673,0 105.99745697306996,-5.923841222696502,0 105.99686199223736,-5.924055261989253,0 105.99677330844601,-5.923887264609979,0
+</coordinates></LinearRing></outerBoundaryIs></Polygon>
+</Placemark>
+<Placemark>
+<name>ruko 8</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9968196587874,-5.923876211841682,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 9</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9969571421864,-5.923794165692803,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 183</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9969002804159,-5.92402893673193,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 184</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9970267175176,-5.923952495068089,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 10</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9970941936011,-5.923708887776719,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 185</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9972034850547,-5.923884313275619,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 11</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9972092200352,-5.923615673571005,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 186</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9973220524347,-5.923812029702802,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 12</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9972992793206,-5.923546201127468,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 187</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9974411720819,-5.923834355556703,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 13</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9973461413063,-5.923505181281389,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 189</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9974404275068,-5.923612480764368,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 188</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9974728047419,-5.923697878327237,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 14</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9973938161545,-5.923467329348505,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 190</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.997545869102,-5.923646890553841,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 191</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9975981766663,-5.923740380919585,0</coordinates></Point>
+</Placemark>
+</Folder>
+<Folder><name>Boundary 10</name>
+<Placemark>
+<name>Boundary 10 Area</name>
+<styleUrl>#polyStyle</styleUrl>
+<Polygon><outerBoundaryIs><LinearRing><coordinates>
+105.9968178165646,-5.927533195471564,0 105.9969360426153,-5.927074127363152,0 105.99727598473264,-5.927548876200786,0 105.99712805110835,-5.9278398266041314,0 105.9968178165646,-5.927533195471564,0
+</coordinates></LinearRing></outerBoundaryIs></Polygon>
+</Placemark>
+<Placemark>
+<name>rumah 57</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9968379672183,-5.927530087375049,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 40</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9969139337411,-5.927533379338076,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 41</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9968883054534,-5.927457953635931,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 39</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9969327865448,-5.92761671785095,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 42</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9968977641682,-5.927395569658825,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 43</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9969673575789,-5.927409255463501,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 44</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.996927290934,-5.927323566403189,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 37</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9970724214156,-5.927685447023859,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 1</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9971619154998,-5.927518775532307,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 46</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9969465996881,-5.927201764969905,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 17</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9971680908947,-5.927660867605587,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 2</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9971958965081,-5.927551626137317,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 36</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9971371014451,-5.927752427748229,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 35</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9971199986217,-5.927808842950111,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 3</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9972544837347,-5.927544342583434,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 47</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9969454454462,-5.927112752731039,0</coordinates></Point>
+</Placemark>
+</Folder>
+<Folder><name>Boundary 11</name>
+<Placemark>
+<name>Boundary 11 Area</name>
+<styleUrl>#polyStyle</styleUrl>
+<Polygon><outerBoundaryIs><LinearRing><coordinates>
+105.99691318928154,-5.928184263921207,0 105.9971616534321,-5.927864160529207,0 105.99728035613367,-5.9280362001604106,0 105.99734294921127,-5.928245398848455,0 105.99715744232893,-5.928526759451063,0 105.99691318928154,-5.928184263921207,0
+</coordinates></LinearRing></outerBoundaryIs></Polygon>
+</Placemark>
+<Placemark>
+<name>rumah 234</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9969366373539,-5.92818309052674,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 233</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9970964990001,-5.928207551098516,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 214</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9970844392943,-5.928104007882388,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 215</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9971695149556,-5.928142792827527,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 232</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9971703081711,-5.928251649465142,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 144</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9971561450408,-5.928037309521828,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 246</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9971093818975,-5.928423627014444,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 64</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.997139095728,-5.927947112274599,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 143</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9972126749734,-5.928036324682418,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 231</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9972422868829,-5.928295121507195,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 216</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9972680092905,-5.928197613719376,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 65</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9972248730213,-5.927989539220415,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 142</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9972704254013,-5.928048487107834,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 34</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9971625138544,-5.927892087443103,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 247</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9971586855788,-5.928494450099336,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 217</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9973273281991,-5.928238667733329,0</coordinates></Point>
+</Placemark>
+</Folder>
+<Folder><name>Boundary 12</name>
+<Placemark>
+<name>Boundary 12 Area</name>
+<styleUrl>#polyStyle</styleUrl>
+<Polygon><outerBoundaryIs><LinearRing><coordinates>
+105.9969110642075,-5.926969601116871,0 105.99761462286449,-5.927621068052188,0 105.99756043280813,-5.927694316131261,0 105.99742472471661,-5.927827165859983,0 105.99727412584886,-5.927869762801068,0 105.99723121042179,-5.927864040743866,0 105.9969110642075,-5.926969601116871,0
+</coordinates></LinearRing></outerBoundaryIs></Polygon>
+</Placemark>
+<Placemark>
+<name>rumah 48</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9969496974745,-5.927030636692689,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 4</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9973467148239,-5.92752670655877,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 5</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9974267624302,-5.927525661694082,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 14</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9973467870562,-5.927606713938048,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 16</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9972963710798,-5.92766772587897,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 6</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9974863154793,-5.927548889210756,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 13</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9974728913916,-5.92762591893825,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 18</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9972893704076,-5.927751856275346,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 15</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9974082370217,-5.927689013092278,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 7</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9975429292326,-5.927584401127741,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 33</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9972407394875,-5.927843763626321,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 8</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9975892962536,-5.927622879361159,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 19</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9973477982446,-5.927804539433417,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 32</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9972797535121,-5.927848965496505,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 12</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.997540032566,-5.927689468523953,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 20</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9974166615737,-5.927810241004609,0</coordinates></Point>
+</Placemark>
+</Folder>
+<Folder><name>Boundary 13</name>
+<Placemark>
+<name>Boundary 13 Area</name>
+<styleUrl>#polyStyle</styleUrl>
+<Polygon><outerBoundaryIs><LinearRing><coordinates>
+105.99714302938585,-5.929075113435014,0 105.99724608173075,-5.9288470678224785,0 105.9973207832716,-5.928707627697363,0 105.99753375123066,-5.929057591170096,0 105.99754737002222,-5.929170574184877,0 105.9974490119128,-5.929349376684016,0 105.9973740621157,-5.929296510131927,0 105.99714302938585,-5.929075113435014,0
+</coordinates></LinearRing></outerBoundaryIs></Polygon>
+</Placemark>
+<Placemark>
+<name>ruko 49</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9971639759309,-5.929074828591906,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 50</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9972151774737,-5.929114498974721,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 51</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9972756890332,-5.929173857797483,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 334</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9973053770703,-5.928989019876469,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 335</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9973681326965,-5.929056892057697,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 291</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9973360312862,-5.928942958987271,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 52</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9973309512816,-5.929222007235838,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 337</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.997377882441,-5.929153279498007,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 290</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9972576598808,-5.928867514398692,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 292</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9974255307319,-5.928987657404994,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 53</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9973740056853,-5.929276098316372,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 336</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9974578188049,-5.929130176254345,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 294</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.997519177608,-5.929058899260163,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 282</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9973255703725,-5.928740750648586,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko54</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9974421418645,-5.929324158818271,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 313</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9975315583276,-5.929161611091781,0</coordinates></Point>
+</Placemark>
+</Folder>
+<Folder><name>Boundary 14</name>
+<Placemark>
+<name>Boundary 14 Area</name>
+<styleUrl>#polyStyle</styleUrl>
+<Polygon><outerBoundaryIs><LinearRing><coordinates>
+105.99725621820598,-5.928639344787767,0 105.99727570578773,-5.928499824976235,0 105.99731293780287,-5.9283325952686265,0 105.99739385133249,-5.928375894332986,0 105.99754620178922,-5.928457639119797,0 105.9975893473147,-5.928656151018827,0 105.99758887737799,-5.928803479597121,0 105.99748686478215,-5.928845062033144,0 105.99740124386918,-5.928780688987079,0 105.99725621820598,-5.928639344787767,0
+</coordinates></LinearRing></outerBoundaryIs></Polygon>
+</Placemark>
+<Placemark>
+<name>rumah 267</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9972718271394,-5.928635673848693,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 268</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9973590108124,-5.928660324634908,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 248</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9972895431228,-5.928508837656391,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 250</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9973755953107,-5.928538754814006,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 269</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9974255811022,-5.92869124254952,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 283</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9974036686514,-5.92876416857534,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 251</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9974585074285,-5.928546942152596,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 270</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9974959191169,-5.928720987674868,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 252</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9975282732357,-5.92858645166457,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 229</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9973969481635,-5.928396173435256,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 228</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9974653713207,-5.928433343286048,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 284</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.997481505845,-5.928822689526308,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 230</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9973233904093,-5.928356810649475,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 256</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9975746717837,-5.928650952240566,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 227</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9975354485787,-5.928470486877811,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 271</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9975742445685,-5.928784887311743,0</coordinates></Point>
+</Placemark>
+</Folder>
+<Folder><name>Boundary 15</name>
+<Placemark>
+<name>Boundary 15 Area</name>
+<styleUrl>#polyStyle</styleUrl>
+<Polygon><outerBoundaryIs><LinearRing><coordinates>
+105.99728836933431,-5.927997697405497,0 105.99733597383226,-5.9278624558380555,0 105.99749133894403,-5.927803673400361,0 105.99753823710137,-5.9278074929080695,0 105.99758807364759,-5.927923102779822,0 105.9975129185854,-5.9281961415064615,0 105.99739635659724,-5.928298770550896,0 105.99730923615294,-5.928083245108139,0 105.99728836933431,-5.927997697405497,0
+</coordinates></LinearRing></outerBoundaryIs></Polygon>
+</Placemark>
+<Placemark>
+<name>rumah 66</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9973014778516,-5.927997595135649,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 67</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9973689917703,-5.928034849447308,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 141</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9973204476867,-5.928075365774414,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 140</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9973674614575,-5.928108960958309,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 31</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9973447546679,-5.927874648256156,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 68</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.99741329034,-5.928069207597215,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 30</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9974018171791,-5.927883424441224,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 29</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9974639590763,-5.927901214225224,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 139</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9974404687226,-5.928136007586192,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 69</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.997485796991,-5.928095072109805,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 28</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9975213854791,-5.927921275087491,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 21</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9974859956786,-5.927821209676434,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 138</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9975056135344,-5.928177998863798,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 27</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9975739363182,-5.92792978183958,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 22</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9975286303671,-5.927824681956169,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 218</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9973996480906,-5.928271297995102,0</coordinates></Point>
+</Placemark>
+</Folder>
+<Folder><name>Boundary 16</name>
+<Placemark>
+<name>Boundary 16 Area</name>
+<styleUrl>#polyStyle</styleUrl>
+<Polygon><outerBoundaryIs><LinearRing><coordinates>
+105.99743387937181,-5.928300829040203,0 105.99757820889363,-5.928079017091059,0 105.9976635723275,-5.9281320512346865,0 105.99776048358403,-5.928213402133262,0 105.9978072587044,-5.928365032632375,0 105.99770069768248,-5.9285844083571515,0 105.99761283405245,-5.928616725486547,0 105.99743387937181,-5.928300829040203,0
+</coordinates></LinearRing></outerBoundaryIs></Polygon>
+</Placemark>
+<Placemark>
+<name>rumah 219</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9974536167616,-5.928303240244019,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 220</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9975255023181,-5.928340282263068,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 137</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9975587656697,-5.928224313402556,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 221</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9975921380407,-5.928376895104801,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 136</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9976295687132,-5.928260389395752,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 222</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9976385912368,-5.928409945663356,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 70</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9975848254178,-5.928101593017525,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 135</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9977081091862,-5.928323443866739,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 71</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9976624285395,-5.928149805875368,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 226</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.997614266792,-5.928513158126846,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 223</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9976929615379,-5.928438875754476,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 72</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9977505296818,-5.928223761237709,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 224</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9977324134639,-5.928475306261966,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 253</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9976163028349,-5.928590418831605,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 134</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9977930525185,-5.928361607145995,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 225</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9976961788622,-5.928561039623063,0</coordinates></Point>
+</Placemark>
+</Folder>
+<Folder><name>Boundary 17</name>
+<Placemark>
+<name>Boundary 17 Area</name>
+<styleUrl>#polyStyle</styleUrl>
+<Polygon><outerBoundaryIs><LinearRing><coordinates>
+105.99747819370394,-5.929360826934474,0 105.99750556230939,-5.929216519309542,0 105.99760864208386,-5.929112554066578,0 105.99766475663017,-5.929140867774561,0 105.99771239520423,-5.92916976387157,0 105.99777832510023,-5.929389797925191,0 105.99771347952647,-5.929521127929188,0 105.9976517005876,-5.929485637870319,0 105.99758126605772,-5.929441241694507,0 105.99753208435109,-5.929404484737068,0 105.99747819370394,-5.929360826934474,0
+</coordinates></LinearRing></outerBoundaryIs></Polygon>
+</Placemark>
+<Placemark>
+<name>ruko55</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9974913252359,-5.929357504686912,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 56</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9975403167333,-5.929397193598362,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 57</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9975850273757,-5.929430609014215,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 339</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9975797606863,-5.929267637521956,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 338</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9975162057863,-5.929226315936975,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 340</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9976431744647,-5.929300996235056,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 342</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9976722124735,-5.929337251661558,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 314</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9976013208042,-5.929207313338376,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 58</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9976490587665,-5.929470969174044,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 343</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.997716046329,-5.929348311987805,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 341</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9977025354345,-5.92926619365125,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 315</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9976099146722,-5.929131802079735,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko59</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9977052214382,-5.929503232863926,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 316</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9976609278961,-5.929157541814265,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 345</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9977641719598,-5.929383841951201,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 317</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9977042356907,-5.929183810993364,0</coordinates></Point>
+</Placemark>
+</Folder>
+<Folder><name>Boundary 18</name>
+<Placemark>
+<name>Boundary 18 Area</name>
+<styleUrl>#polyStyle</styleUrl>
+<Polygon><outerBoundaryIs><LinearRing><coordinates>
+105.99752024062782,-5.923387914902163,0 105.99767458728016,-5.922414214552312,0 105.9983656426993,-5.923031502879829,0 105.99782164242279,-5.923711360025211,0 105.99766436453774,-5.923736468193949,0 105.99752024062782,-5.923387914902163,0
+</coordinates></LinearRing></outerBoundaryIs></Polygon>
+</Placemark>
+<Placemark>
+<name>ruko 15</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9975465183447,-5.923375949193847,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 16</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9976813352249,-5.923284428501966,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 199</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9978060696852,-5.923465235998371,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 200</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9978403441035,-5.923379893063612,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 193</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9977500332142,-5.92362460373695,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 198</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9978782088885,-5.923456268943569,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 195</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9978186323379,-5.923584004586939,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 192</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.997677540081,-5.923692815822744,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 196</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9978769391803,-5.923597525750749,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 194</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9978205199765,-5.9236699902148,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 197</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9979238722463,-5.923527233617688,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 201</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9980270204421,-5.923170720120225,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 202</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9981327114682,-5.92318300676081,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 17</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9981549804724,-5.922959223742334,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 203</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9983150656824,-5.923051938264453,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>PT</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9976868334832,-5.922490767057619,0</coordinates></Point>
+</Placemark>
+</Folder>
+<Folder><name>Boundary 19</name>
+<Placemark>
+<name>Boundary 19 Area</name>
+<styleUrl>#polyStyle</styleUrl>
+<Polygon><outerBoundaryIs><LinearRing><coordinates>
+105.9975329829427,-5.927769996944375,0 105.99761087209525,-5.9276288601161795,0 105.99767535680114,-5.927655007252264,0 105.99798787557188,-5.9281147727250225,0 105.99813418515002,-5.928404605890905,0 105.99798413384862,-5.928538067638997,0 105.99780709317822,-5.928580474882329,0 105.9975329829427,-5.927769996944375,0
+</coordinates></LinearRing></outerBoundaryIs></Polygon>
+</Placemark>
+<Placemark>
+<name>rumah 23</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9975589779945,-5.927799890539692,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 24</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9975765037101,-5.927837571222208,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 11</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9976049953112,-5.927746174961188,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 25</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9976312932658,-5.92785274296235,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 26</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9976401837093,-5.927906826345606,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 9</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.997629786315,-5.927671584332242,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 10</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9976884087749,-5.927695354455955,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 74</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9978416012524,-5.928164106875703,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 76</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9979725167483,-5.928113323067554,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 75</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.99792153374,-5.92821008604607,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 73</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9978324714996,-5.928273993892106,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 77</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9979983354277,-5.928282998064612,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 133</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.997905005202,-5.928430937353873,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 131</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9978081691177,-5.928536688665106,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 78</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9981055254557,-5.928376807763811,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 132</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9979691151817,-5.928498136625713,0</coordinates></Point>
+</Placemark>
+</Folder>
+<Folder><name>Boundary 20</name>
+<Placemark>
+<name>Boundary 20 Area</name>
+<styleUrl>#polyStyle</styleUrl>
+<Polygon><outerBoundaryIs><LinearRing><coordinates>
+105.99754814089121,-5.928960425020215,0 105.9976510440826,-5.928655731161858,0 105.99788797511243,-5.928855542532809,0 105.99783810249625,-5.929156918350875,0 105.9977640655483,-5.929234165101529,0 105.99754814089121,-5.928960425020215,0
+</coordinates></LinearRing></outerBoundaryIs></Polygon>
+</Placemark>
+<Placemark>
+<name>rumah 293</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9975653885944,-5.928961527875964,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 285</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9976297703802,-5.928884258321992,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 295</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9976393824675,-5.929037192922928,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 272</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9976615721295,-5.928840026744281,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 296</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9976783043276,-5.929074544327983,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 286</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9977307341729,-5.928982817575263,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 273</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9977089047485,-5.928868621802166,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 274</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9977789771205,-5.928902892852864,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 258</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9977017829359,-5.92877030268691,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 297</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9977637485494,-5.929102325206688,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 259</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9977831590676,-5.928819789063427,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 275</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.997826154896,-5.928933556964252,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 257</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9976589369502,-5.928684533459276,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 318</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9977616837372,-5.929210382495341,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 298</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9978289900535,-5.929140158176565,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 126</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9978743287955,-5.928866180160141,0</coordinates></Point>
+</Placemark>
+</Folder>
+<Folder><name>Boundary 21</name>
+<Placemark>
+<name>Boundary 21 Area</name>
+<styleUrl>#polyStyle</styleUrl>
+<Polygon><outerBoundaryIs><LinearRing><coordinates>
+105.99766489028926,-5.928615909274826,0 105.9981195979542,-5.928452489869684,0 105.99808185279356,-5.928878245116864,0 105.9980412680223,-5.928933616518359,0 105.99789048697947,-5.929104844227837,0 105.99766489028926,-5.928615909274826,0
+</coordinates></LinearRing></outerBoundaryIs></Polygon>
+</Placemark>
+<Placemark>
+<name>rumah 254</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9976916838273,-5.928632373977252,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 129</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9977770903339,-5.928689964854438,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 130</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9978532236052,-5.928612356970567,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 128</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9978340839124,-5.928734129648342,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 255</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9979040153583,-5.928663962503073,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 127</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9978838023905,-5.928770589126253,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 82</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9979533528605,-5.92872233725967,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 81</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9979897999059,-5.928638642405841,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 83</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9980059427297,-5.928798437419466,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 125</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9979595075765,-5.928896580648453,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 80</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9980751815637,-5.928579873542354,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 276</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9979112794169,-5.92897024981876,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 79</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9981050544318,-5.928483810881669,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 84</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9980707406494,-5.928870861106377,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 124</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9980338454028,-5.9289211987441,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 287</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9978967717275,-5.929076860298171,0</coordinates></Point>
+</Placemark>
+</Folder>
+<Folder><name>Boundary 22</name>
+<Placemark>
+<name>Boundary 22 Area</name>
+<styleUrl>#polyStyle</styleUrl>
+<Polygon><outerBoundaryIs><LinearRing><coordinates>
+105.99774571805301,-5.929529108001358,0 105.99781866445709,-5.929223275317479,0 105.99803638938957,-5.929364113753504,0 105.99806825301201,-5.929596432408432,0 105.99800951522907,-5.929758372292274,0 105.99791442839415,-5.929730049877836,0 105.99781278921385,-5.929653913484236,0 105.99777777192045,-5.9295927687668835,0 105.99774571805301,-5.929529108001358,0
+</coordinates></LinearRing></outerBoundaryIs></Polygon>
+</Placemark>
+<Placemark>
+<name>ruko 60</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9977595565217,-5.929531553113757,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 61</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9977886964012,-5.929589426536962,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 62</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9978205303043,-5.929645012643646,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 346</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9978571202318,-5.929400818848315,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 63</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9978604443739,-5.929673655993597,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 347</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9979274012932,-5.929480916793309,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 344</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9978189284687,-5.929309692844186,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 64</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9979129295591,-5.92971422754692,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 321</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9979554186596,-5.929372300924295,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 322</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9980006314717,-5.929434016399252,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 320</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9979138039558,-5.929322871039866,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 348</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.998031942713,-5.929502734906063,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 319</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9978258714345,-5.92925352340114,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 349</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9980527701208,-5.929592757120188,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 323</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9980238031913,-5.929381558342981,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 67</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9979993721363,-5.929739975196409,0</coordinates></Point>
+</Placemark>
+</Folder>
+<Folder><name>Boundary 23</name>
+<Placemark>
+<name>Boundary 23 Area</name>
+<styleUrl>#polyStyle</styleUrl>
+<Polygon><outerBoundaryIs><LinearRing><coordinates>
+105.99788361983603,-5.9292339971218935,0 105.9978896664005,-5.929162691656864,0 105.998048298815,-5.928952964227569,0 105.99812615975672,-5.928985051647682,0 105.998205810719,-5.929198185867715,0 105.9982395681536,-5.929340498307547,0 105.99810726270118,-5.929394221594636,0 105.9979991682753,-5.92932272126944,0 105.99788361983603,-5.9292339971218935,0
+</coordinates></LinearRing></outerBoundaryIs></Polygon>
+</Placemark>
+<Placemark>
+<name>rumah 300</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9978998766084,-5.929230796607327,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 301</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9979569283118,-5.929212947724751,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 299</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9979053734852,-5.929165973457301,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 302</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9979991886347,-5.92923490426088,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 304</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9980049206441,-5.929311454923279,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 288</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.997968712275,-5.92910405734105,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 303</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9980682341684,-5.929237266423173,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 289</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9980658669935,-5.929135653784147,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 305</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9981041609599,-5.929237865492714,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 120</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9981393166848,-5.929173793444451,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>324</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.998103188304,-5.929376455218912,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 306</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9981610776776,-5.929292423529277,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 119</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9981927774111,-5.929198240921711,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 123</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9980495847711,-5.928975312157942,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 122</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9981203674454,-5.929004482539862,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 307</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.998223465988,-5.929327615867012,0</coordinates></Point>
+</Placemark>
+</Folder>
+<Folder><name>Boundary 24</name>
+<Placemark>
+<name>Boundary 24 Area</name>
+<styleUrl>#polyStyle</styleUrl>
+<Polygon><outerBoundaryIs><LinearRing><coordinates>
+105.99798365497364,-5.929809398372422,0 105.99810736097022,-5.929623970913929,0 105.9982404503483,-5.929539229909805,0 105.99828808038757,-5.929615653913109,0 105.99836181276694,-5.929953381105365,0 105.99827652145095,-5.930086356156668,0 105.99798365497364,-5.929809398372422,0
+</coordinates></LinearRing></outerBoundaryIs></Polygon>
+</Placemark>
+<Placemark>
+<name>ruko 68</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9980041996866,-5.929805937768434,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 69</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9980621799696,-5.929834229468181,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 70</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9981112802295,-5.929884721651234,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 351</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9981267156039,-5.929750883609706,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 71</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9981483758171,-5.929921559299351,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 352</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9981984698044,-5.929762652547987,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 350</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9981166596835,-5.929637367351622,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 72</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9981815916534,-5.92997192703841,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 320</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9981959022226,-5.929656127618214,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 353</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9982492669318,-5.929804497843847,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 73</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.998222016109,-5.930004872054757,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 354</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9983023759295,-5.929869591549283,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 329</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9982809500629,-5.929629806441785,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 328</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9982376500272,-5.929560330075145,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 74</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9982704419387,-5.930057717572294,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 355</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9983479794987,-5.929936831162018,0</coordinates></Point>
+</Placemark>
+</Folder>
+<Folder><name>Boundary 25</name>
+<Placemark>
+<name>Boundary 25 Area</name>
+<styleUrl>#polyStyle</styleUrl>
+<Polygon><outerBoundaryIs><LinearRing><coordinates>
+105.99815012369504,-5.928920154929863,0 105.99846962424101,-5.929027572581438,0 105.99858185103304,-5.929096056880106,0 105.99856873217246,-5.929173031047919,0 105.99840707170624,-5.929282652236097,0 105.99827831623983,-5.929367797210696,0 105.99823248903765,-5.929243934996374,0 105.99816123238614,-5.929024040144146,0 105.99815012369504,-5.928920154929863,0
+</coordinates></LinearRing></outerBoundaryIs></Polygon>
+</Placemark>
+<Placemark>
+<name>rumah 85</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9981688560922,-5.928940314027451,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 86</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9982528762592,-5.92897152342527,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 121</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9981789549023,-5.929034755131345,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 87</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9983564844279,-5.929010284541412,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 113</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9982579470505,-5.9291595430444,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 112</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.998334144774,-5.929174039925274,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 118</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9982437336764,-5.929234659542461,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 88</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.998459311134,-5.929037966437973,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 111</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9984032594102,-5.929178519444799,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 117</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9983107006151,-5.929258029864915,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 110</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9984641764306,-5.929142991304437,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 116</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9984024451933,-5.929269857033118,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 109</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9985001613782,-5.92917686433311,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 89</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9985613354904,-5.929100224891308,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 308</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9982853947693,-5.92934726155548,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 108</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9985494092535,-5.929170201407502,0</coordinates></Point>
+</Placemark>
+</Folder>
+<Folder><name>Boundary 26</name>
+<Placemark>
+<name>Boundary 26 Area</name>
+<styleUrl>#polyStyle</styleUrl>
+<Polygon><outerBoundaryIs><LinearRing><coordinates>
+105.99820692675027,-5.92946260647116,0 105.99835481900313,-5.929360214733095,0 105.99848355364742,-5.929271229427069,0 105.9986238744509,-5.929191709618968,0 105.99868523705142,-5.92938169741815,0 105.99868385318433,-5.929591479485258,0 105.99837231194883,-5.929879501958508,0 105.99820692675027,-5.92946260647116,0
+</coordinates></LinearRing></outerBoundaryIs></Polygon>
+</Placemark>
+<Placemark>
+<name>rumah 325</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9982324084228,-5.929461310286928,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 326</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9983197426038,-5.92949959972579,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 309</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9983668559254,-5.929368226888687,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 327</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9984135214136,-5.929537330346743,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 310</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9984584457711,-5.929419527042811,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 321</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9983637055247,-5.92971019446142,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 115</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9984838874202,-5.929287331155936,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 332</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9984792238075,-5.929653145896021,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 311</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9985467283634,-5.929437185409643,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 312</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9985438368076,-5.92954375334768,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 114</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9985639242382,-5.929288873811195,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 333</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9983827586033,-5.929840306184516,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 101</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9986473280214,-5.929489244506027,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 102</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9986672359693,-5.929387756602373,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 100</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9986659779083,-5.929578467572471,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 106</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.998611451787,-5.929215040421298,0</coordinates></Point>
+</Placemark>
+</Folder>
+<Folder><name>Boundary 27</name>
+<Placemark>
+<name>Boundary 27 Area</name>
+<styleUrl>#polyStyle</styleUrl>
+<Polygon><outerBoundaryIs><LinearRing><coordinates>
+105.9983935202527,-5.9299555436794,0 105.99859052093262,-5.92972411037088,0 105.99878260924156,-5.929613824870049,0 105.99893121106734,-5.929809892448721,0 105.99890345948174,-5.929975534942901,0 105.99887319439216,-5.93010625873803,0 105.99881341038282,-5.9302258589658114,0 105.99873640641633,-5.9303340779121445,0 105.99862414885321,-5.930434464123325,0 105.99856298712534,-5.930341247859985,0 105.9983935202527,-5.9299555436794,0
+</coordinates></LinearRing></outerBoundaryIs></Polygon>
+</Placemark>
+<Placemark>
+<name>rumah 356</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9984233044856,-5.929964319835011,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 414</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9985170153712,-5.930052385426966,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 358</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.998692364071,-5.929930876524264,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9986023960128,-5.929753925918175,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 360</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9986016075088,-5.930178685756314,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 359</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9987082016769,-5.930058753983346,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 357</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.998743337357,-5.929783891270003,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 75</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9985773652789,-5.93031495999918,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 415</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.998817079996,-5.929838671723171,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 365</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9988050227857,-5.930210061004476,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 364</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9988593718851,-5.930101333524675,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 363</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9988868856029,-5.929982493710922,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 366</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9987350191798,-5.930308441864779,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 99</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9987770217482,-5.929653666371966,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 76</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9986329668497,-5.930399702056761,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 362</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9989121143171,-5.929831909625303,0</coordinates></Point>
+</Placemark>
+</Folder>
+<Folder><name>Boundary 28</name>
+<Placemark>
+<name>Boundary 28 Area</name>
+<styleUrl>#polyStyle</styleUrl>
+<Polygon><outerBoundaryIs><LinearRing><coordinates>
+105.9986010907411,-5.929151620532859,0 105.99864476080721,-5.92910806390103,0 105.99874818070818,-5.929165780619241,0 105.99898073316447,-5.929306528799426,0 105.99906429367623,-5.929529272651703,0 105.99913845793839,-5.929767004546049,0 105.99895233017173,-5.929729938572374,0 105.99880037436377,-5.92961328781368,0 105.99864741408761,-5.929314848156506,0 105.9986010907411,-5.929151620532859,0
+</coordinates></LinearRing></outerBoundaryIs></Polygon>
+</Placemark>
+<Placemark>
+<name>rumah 107</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9986229879026,-5.929175072662123,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 90</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9986626879627,-5.929135475724096,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 105</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9986573279573,-5.929246226064616,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 91</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9987567060545,-5.929187945467924,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 104</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.998717137002,-5.929295294060634,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 103</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9986651000358,-5.929323461410893,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 92</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9987679084291,-5.929250402898865,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 93</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9988079082028,-5.929353544792943,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 94</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9988625115637,-5.929427527165469,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 96</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9989681173784,-5.929315898359002,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 95</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9989172106458,-5.92944907298845,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 97</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.998862702708,-5.929514151190597,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 98</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9988041548323,-5.929594770190143,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Untitled Polygon</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.99904408148,-5.929518392770163,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 361</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9989422964759,-5.929700816334409,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 367</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9991115035365,-5.929734512674114,0</coordinates></Point>
+</Placemark>
+</Folder>
+<Folder><name>Boundary 29</name>
+<Placemark>
+<name>Boundary 29 Area</name>
+<styleUrl>#polyStyle</styleUrl>
+<Polygon><outerBoundaryIs><LinearRing><coordinates>
+105.99866095476654,-5.930457207473009,0 105.99881003452352,-5.930343162182352,0 105.99896307119754,-5.930233055505244,0 105.99915293797311,-5.9304600844733555,0 105.9990660437537,-5.930647250510319,0 105.99897918371549,-5.930703289898536,0 105.99888220682692,-5.93074535227266,0 105.99866095476654,-5.930457207473009,0
+</coordinates></LinearRing></outerBoundaryIs></Polygon>
+</Placemark>
+<Placemark>
+<name>ruko 77</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9986854709924,-5.930462258771768,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 78</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9987492076455,-5.930505316479361,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 79</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9987954870188,-5.930582356636293,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 371</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9988209980442,-5.930358581234806,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 372</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9988728334083,-5.930419646836028,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 375</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9989193663528,-5.93053452871113,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 80</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9988412008827,-5.930655979058847,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 373</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.99896838368,-5.930395282810776,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 377</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9990044436836,-5.930494666631481,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 379</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9989686096244,-5.930621053361554,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 81</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9988866092291,-5.930724208589632,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 370</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9989601222933,-5.930258484255618,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 82</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9989747700369,-5.930685970067701,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 374</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9990658879575,-5.930396894182381,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 83</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.999053733708,-5.930635025169322,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 376</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9991327284529,-5.930464874226628,0</coordinates></Point>
+</Placemark>
+</Folder>
+<Folder><name>Boundary 30</name>
+<Placemark>
+<name>Boundary 30 Area</name>
+<styleUrl>#polyStyle</styleUrl>
+<Polygon><outerBoundaryIs><LinearRing><coordinates>
+105.99895070886647,-5.929872891488129,0 105.99928674182725,-5.929738751824697,0 105.99940230133791,-5.929773251646436,0 105.99951018271196,-5.929932308273537,0 105.99945820487923,-5.930045367194074,0 105.99936902666099,-5.930199838555771,0 105.99904511310024,-5.930163032071569,0 105.99896287494215,-5.930059115061032,0 105.99895070886647,-5.929872891488129,0
+</coordinates></LinearRing></outerBoundaryIs></Polygon>
+</Placemark>
+<Placemark>
+<name>rumah 416</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9989777484505,-5.929881998581427,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 368</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9990542382569,-5.929863611690661,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 369</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9989888085193,-5.930051292738611,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 393</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9991483732867,-5.929927197928772,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 411</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9992028059331,-5.929989960919128,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 378</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9990635704812,-5.93014576274819,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 386</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9992832329603,-5.929760053432853,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 412</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.999311211483,-5.929871876544238,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 410</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9992911924371,-5.930007896664254,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 482</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9992858758911,-5.9301233484238,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 409</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9993499357259,-5.930018628113587,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 413</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9993947366232,-5.929893010317184,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 387</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9993882870609,-5.929791416907161,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 383</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9993580373546,-5.930179223188373,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 408</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9994391084621,-5.93003879467774,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 407</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9994863610373,-5.929936013840889,0</coordinates></Point>
+</Placemark>
+</Folder>
+<Folder><name>Boundary 31</name>
+<Placemark>
+<name>Boundary 31 Area</name>
+<styleUrl>#polyStyle</styleUrl>
+<Polygon><outerBoundaryIs><LinearRing><coordinates>
+105.99895817971134,-5.922083795105242,0 105.99995706285307,-5.929987454324741,0 105.99993485088142,-5.930179534837176,0 105.99952098128517,-5.930256292276855,0 105.99948425109662,-5.929880833416848,0 105.99895817971134,-5.922083795105242,0
+</coordinates></LinearRing></outerBoundaryIs></Polygon>
+</Placemark>
+<Placemark>
+<name>ruko 18</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9990138965708,-5.922665048458599,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 389</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9994921432847,-5.929753265105514,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 390</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9996839536899,-5.929843179955072,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 388</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9995982594657,-5.929862207502151,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 391</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9998078247496,-5.929855901744451,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 392</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9999219721542,-5.929850193203598,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 405</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9996022385973,-5.929951693006936,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 395</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9998108590132,-5.92994296741192,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 404</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9996545656008,-5.929987288004738,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 401</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9997292997157,-5.930004837990037,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 406</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9995285871583,-5.930030358015946,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 402</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9996683159607,-5.930044697665363,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 400</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9997928990352,-5.930033513530985,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 107</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9999017794527,-5.930024811851267,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 403</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9996100136496,-5.930056529749991,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 100</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9995255343652,-5.930094591341884,0</coordinates></Point>
+</Placemark>
+</Folder>
+<Folder><name>Boundary 32</name>
+<Placemark>
+<name>Boundary 32 Area</name>
+<styleUrl>#polyStyle</styleUrl>
+<Polygon><outerBoundaryIs><LinearRing><coordinates>
+105.99916326922936,-5.93055689188785,0 105.99926180913016,-5.9303886607372505,0 105.99955656668467,-5.9301482153270255,0 105.99962646445613,-5.930103967286016,0 105.99969864505606,-5.930125895670531,0 105.99980116855527,-5.930162106220412,0 105.99977572930483,-5.930232232057092,0 105.99971785944894,-5.930344489822104,0 105.99943105492291,-5.930480329567392,0 105.99916326922936,-5.93055689188785,0
+</coordinates></LinearRing></outerBoundaryIs></Polygon>
+</Placemark>
+<Placemark>
+<name>rumah 385</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9991992605801,-5.930531950085679,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 380</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9992888423081,-5.930379012676043,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 84</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9994427021197,-5.930462347976172,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 381</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9994004651026,-5.930301321315068,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 85</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9995247033146,-5.930422102556942,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 384</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9995434187179,-5.93032556617243,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rumah 394</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9994730726119,-5.930235074845269,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>rulo 90</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9995568037213,-5.930160425939475,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 89</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.999607463113,-5.930181283982889,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 86</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.999703433507,-5.930338857298636,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 88</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9996698899988,-5.930202925573194,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 101</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9996203471499,-5.930120200447647,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 102</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9996859658771,-5.930140135342661,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 87</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9997560424669,-5.93023680478499,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 103</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.999739213639,-5.930159713512261,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 104</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9997791690582,-5.930173054024372,0</coordinates></Point>
+</Placemark>
+</Folder>
+<Folder><name>Boundary 33</name>
+<Placemark>
+<name>Boundary 33 Area</name>
+<styleUrl>#polyStyle</styleUrl>
+<Polygon><outerBoundaryIs><LinearRing><coordinates>
+105.99983831722166,-5.930206497065092,0 105.99988641394374,-5.930112207265311,0 105.99983831722166,-5.930206497065092,0
+</coordinates></LinearRing></outerBoundaryIs></Polygon>
+</Placemark>
+<Placemark>
+<name>ruko 105</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9998405034363,-5.930202211165102,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ruko 106</name>
+<styleUrl>#hpStyle</styleUrl>
+<Point><coordinates>105.9998842277291,-5.930116493165301,0</coordinates></Point>
+</Placemark>
+</Folder>
+</Folder>
+</Document></kml>

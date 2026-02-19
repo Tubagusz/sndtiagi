@@ -1,0 +1,529 @@
+Root-level folders: 1
+FOLDER: RKB000042 (0 placemarks, 6 subfolders)
+  FOLDER: BOUNDARY CLUSTER (1 placemarks, 0 subfolders)
+    > BOUNDARY PERUM ROYAL GARDEN
+  FOLDER: FDT (2 placemarks, 0 subfolders)
+    > LBK.100.0101.RYGDN-1.019
+    > LBK.100.0101.RYGDN-2.020
+  FOLDER: LINE A - FDT 1 (0 placemarks, 17 subfolders)
+    FOLDER: BOUNDARY FAT (17 placemarks, 0 subfolders)
+      > FAT A01
+      > FAT A02
+      > FAT A03
+      > FAT A04
+      > FAT A05
+      ... +12 more
+    FOLDER: FAT (17 placemarks, 0 subfolders)
+      > RYGDN-1.019.A01
+      > RYGDN-1.019.A02
+      > RYGDN-1.019.A03
+      > RYGDN-1.019.A04
+      > RYGDN-1.019.A05
+      ... +12 more
+    FOLDER: HP COVER (0 placemarks, 17 subfolders)
+      FOLDER: A01 (14 placemarks, 0 subfolders)
+        > HN L-10
+        > HN L-12
+        > HN L-14
+        > HN L-16
+        > HN L-2
+        ... +9 more
+      FOLDER: A02 (16 placemarks, 0 subfolders)
+        > HN Q-10
+        > HN Q-12
+        > HN Q-14
+        > HN Q-16
+        > HN Q-18
+        ... +11 more
+      FOLDER: A03 (16 placemarks, 0 subfolders)
+        > HN M-10
+        > HN M-6
+        > HN M-8
+        > HN P-1
+        > HN P-11
+        ... +11 more
+      FOLDER: A04 (16 placemarks, 0 subfolders)
+        > HN P-10
+        > HN P-12
+        > HN P-14
+        > HN P-16
+        > HN P-18
+        ... +11 more
+      FOLDER: A05 (16 placemarks, 0 subfolders)
+        > HN O-10
+        > HN O-12
+        > HN O-14
+        > HN O-16
+        > HN O-18
+        ... +11 more
+      FOLDER: A06 (15 placemarks, 0 subfolders)
+        > HN K-20
+        > HN L-18
+        > HN L-20
+        > HN L-23
+        > HN M-11
+        ... +10 more
+      FOLDER: A07 (16 placemarks, 0 subfolders)
+        > HN N-10
+        > HN N-12
+        > HN N-14
+        > HN N-16
+        > HN N-18
+        ... +11 more
+      FOLDER: A08 (16 placemarks, 0 subfolders)
+        > HN K-10
+        > HN K-12
+        > HN K-16
+        > HN K-18
+        > HN K-4
+        ... +11 more
+      FOLDER: A09 (16 placemarks, 0 subfolders)
+        > HN J-2
+        > HN J-4
+        > HN J-6
+        > HN J-8
+        > HN K-1
+        ... +11 more
+      FOLDER: A10 (16 placemarks, 0 subfolders)
+        > HN J-10
+        > HN J-12
+        > HN J-14
+        > HN J-16
+        > HN J-18
+        ... +11 more
+      FOLDER: A11 (16 placemarks, 0 subfolders)
+        > HN I-34
+        > HN I-36
+        > HN J-30
+        > HN J-32
+        > HN J-34
+        ... +11 more
+      FOLDER: A12 (16 placemarks, 0 subfolders)
+        > HN I-20
+        > HN I-22
+        > HN I-24
+        > HN I-26
+        > HN I-28
+        ... +11 more
+      FOLDER: A13 (16 placemarks, 0 subfolders)
+        > HN I-10
+        > HN I-12
+        > HN I-14
+        > HN I-16
+        > HN I-18
+        ... +11 more
+      FOLDER: A14 (16 placemarks, 0 subfolders)
+        > HN H-10
+        > HN H-12
+        > HN H-2
+        > HN H-4
+        > HN H-6
+        ... +11 more
+      FOLDER: A15 (16 placemarks, 0 subfolders)
+        > HN H-14
+        > HN H-16
+        > HN H-18
+        > HN H-20
+        > HN H-22
+        ... +11 more
+      FOLDER: A16 (16 placemarks, 0 subfolders)
+        > HN G-15
+        > HN G-17
+        > HN G-19
+        > HN G-21
+        > HN H-19
+        ... +11 more
+      FOLDER: A17 (16 placemarks, 0 subfolders)
+        > HN G-1
+        > HN G-11
+        > HN G-13
+        > HN G-3
+        > HN G-5
+        ... +11 more
+    FOLDER: HP UNCOVER (0 placemarks, 0 subfolders)
+    FOLDER: EXISTING POLE EMR 7-2.5 (0 placemarks, 0 subfolders)
+    FOLDER: EXISTING POLE EMR 7-3 (0 placemarks, 0 subfolders)
+    FOLDER: EXISTING POLE EMR 7-4 (3 placemarks, 0 subfolders)
+      > MR.RKB.RYGDN-1.P011
+      > MR.RKB.RYGDN-1.P012
+      > MR.RKB.RYGDN-1.P013
+    FOLDER: EXISTING POLE EMR 9-4 (0 placemarks, 0 subfolders)
+    FOLDER: EXISTING POLE PARTNER 7-4 (0 placemarks, 0 subfolders)
+    FOLDER: EXISTING POLE PARTNER 9-4 (0 placemarks, 0 subfolders)
+    FOLDER: NEW POLE 7-2.5 (5 placemarks, 0 subfolders)
+      > MR.RYGDN-1.P005
+      > MR.RYGDN-1.P013
+      > MR.RYGDN-1.P015
+      > MR.RYGDN-1.P022
+      > MR.RYGDN-1.P026
+    FOLDER: NEW POLE 7-3 (22 placemarks, 0 subfolders)
+      > MR.RYGDN-1.P001
+      > MR.RYGDN-1.P002
+      > MR.RYGDN-1.P003
+      > MR.RYGDN-1.P004
+      > MR.RYGDN-1.P006
+      ... +17 more
+    FOLDER: NEW POLE 7-4 (0 placemarks, 0 subfolders)
+    FOLDER: NEW POLE 9-4 (0 placemarks, 0 subfolders)
+    FOLDER: DISTRIBUTION CABLE (1 placemarks, 0 subfolders)
+      > RYGDN-1.019 - LINE A - FO CABLE (48C/4T) - AE - 1606m
+    FOLDER: SLACK HANGER (0 placemarks, 0 subfolders)
+    FOLDER: SLING WIRE (1 placemarks, 0 subfolders)
+      > SLING 1 = 31 M
+  FOLDER: LINE B - FDT 1 (0 placemarks, 17 subfolders)
+    FOLDER: BOUNDARY FAT (6 placemarks, 0 subfolders)
+      > FAT B01
+      > FAT B02
+      > FAT B03
+      > FAT B04
+      > FAT B05
+      ... +1 more
+    FOLDER: FAT (6 placemarks, 0 subfolders)
+      > RYGDN-1.019.B01
+      > RYGDN-1.019.B02
+      > RYGDN-1.019.B03
+      > RYGDN-1.019.B04
+      > RYGDN-1.019.B05
+      ... +1 more
+    FOLDER: HP COVER (0 placemarks, 6 subfolders)
+      FOLDER: B01 (8 placemarks, 0 subfolders)
+        > HN E4&E6
+        > HN N1-1
+        > HN N1-2
+        > HN-7
+        > HN-8
+        ... +3 more
+      FOLDER: B02 (14 placemarks, 0 subfolders)
+        > HN N1-3
+        > HN N1-4
+        > HN N1-5
+        > HN N1-6
+        > HN N1-7
+        ... +9 more
+      FOLDER: B03 (16 placemarks, 0 subfolders)
+        > HN 0-02
+        > HN 0-1
+        > HN 0-9
+        > HN N2-11
+        > HN N2-7
+        ... +11 more
+      FOLDER: B04 (16 placemarks, 0 subfolders)
+        > HN 0-08
+        > HN O 16
+        > HN P-06
+        > HN P-06
+        > HN P1-04
+        ... +11 more
+      FOLDER: B05 (16 placemarks, 0 subfolders)
+        > HN P1-10
+        > HN P1-12
+        > HN P1-14
+        > HN Q1-03
+        > HN Q1-05
+        ... +11 more
+      FOLDER: B06 (16 placemarks, 0 subfolders)
+        > HN Q11
+        > HN Q2-1
+        > HN Q2-11
+        > HN Q2-2
+        > HN Q2-3
+        ... +11 more
+    FOLDER: HP UNCOVER (0 placemarks, 0 subfolders)
+    FOLDER: EXISTING POLE EMR 7-2.5 (0 placemarks, 0 subfolders)
+    FOLDER: EXISTING POLE EMR 7-3 (0 placemarks, 0 subfolders)
+    FOLDER: EXISTING POLE EMR 7-4 (0 placemarks, 0 subfolders)
+    FOLDER: EXISTING POLE EMR 9-4 (0 placemarks, 0 subfolders)
+    FOLDER: EXISTING POLE PARTNER 7-4 (0 placemarks, 0 subfolders)
+    FOLDER: EXISTING POLE PARTNER 9-4 (0 placemarks, 0 subfolders)
+    FOLDER: NEW POLE 7-2.5 (1 placemarks, 0 subfolders)
+      > MR.RYGDN-1.P033
+    FOLDER: NEW POLE 7-3 (8 placemarks, 0 subfolders)
+      > MR.RYGDN-1.P028
+      > MR.RYGDN-1.P029
+      > MR.RYGDN-1.P030
+      > MR.RYGDN-1.P031
+      > MR.RYGDN-1.P032
+      ... +3 more
+    FOLDER: NEW POLE 7-4 (0 placemarks, 0 subfolders)
+    FOLDER: NEW POLE 9-4 (0 placemarks, 0 subfolders)
+    FOLDER: DISTRIBUTION CABLE (1 placemarks, 0 subfolders)
+      > RYGDN-1.019 - LINE B - FO CABLE (24C/2T) - AE - 462m
+    FOLDER: SLACK HANGER (0 placemarks, 0 subfolders)
+    FOLDER: SLING WIRE (1 placemarks, 0 subfolders)
+      > SLING 1 = 30 M
+  FOLDER: LINE A - FDT 2 (0 placemarks, 17 subfolders)
+    FOLDER: BOUNDARY FAT (19 placemarks, 0 subfolders)
+      > FAT A01
+      > FAT A02
+      > FAT A03
+      > FAT A04
+      > FAT A06
+      ... +14 more
+    FOLDER: FAT (19 placemarks, 0 subfolders)
+      > RYGDN-2.020.A01
+      > RYGDN-2.020.A02
+      > RYGDN-2.020.A03
+      > RYGDN-2.020.A04
+      > RYGDN-2.020.A05
+      ... +14 more
+    FOLDER: HP COVER (0 placemarks, 19 subfolders)
+      FOLDER: A01 (16 placemarks, 0 subfolders)
+        > HN A1
+        > HN A3
+        > HN A5
+        > HN A7
+        > HN A9
+        ... +11 more
+      FOLDER: A02 (16 placemarks, 0 subfolders)
+        > HN C11
+        > HN C13
+        > HN C15
+        > HN C17
+        > HN D1 01
+        ... +11 more
+      FOLDER: A03 (16 placemarks, 0 subfolders)
+        > HN D1 09
+        > HN D2 2
+        > HN D2 4
+        > HN D2 6
+        > HN D2 8
+        ... +11 more
+      FOLDER: A04 (12 placemarks, 0 subfolders)
+        > HN B1
+        > HN B3
+        > HN B5
+        > HN B7
+        > HN B9
+        ... +7 more
+      FOLDER: A05 (16 placemarks, 0 subfolders)
+        > HN A1 03
+        > HN A1 05
+        > HN A1 07
+        > HN B11
+        > HN B13
+        ... +11 more
+      FOLDER: A06 (15 placemarks, 0 subfolders)
+        > HN A1 02
+        > HN A1 04
+        > HN A1 06
+        > HN A1 08
+        > HN A1 10
+        ... +10 more
+      FOLDER: A07 (16 placemarks, 0 subfolders)
+        > HN B10
+        > HN B12
+        > HN B14
+        > HN B16
+        > HN B18
+        ... +11 more
+      FOLDER: A08 (16 placemarks, 0 subfolders)
+        > HN B2
+        > HN C10
+        > HN C12
+        > HN C14
+        > HN C2
+        ... +11 more
+      FOLDER: A09 (16 placemarks, 0 subfolders)
+        > A2
+        > A4
+        > A6
+        > A8
+        > HN C16
+        ... +11 more
+      FOLDER: A10 (16 placemarks, 0 subfolders)
+        > HN G12
+        > HN G14
+        > HN G16
+        > HN G18
+        > HN G20
+        ... +11 more
+      FOLDER: A11 (16 placemarks, 0 subfolders)
+        > HN F2
+        > HN F4
+        > HN F6
+        > HN G10
+        > HN G2
+        ... +11 more
+      FOLDER: A12 (16 placemarks, 0 subfolders)
+        > HN F10
+        > HN F12
+        > HN F14
+        > HN F16
+        > HN F18
+        ... +11 more
+      FOLDER: A13 (16 placemarks, 0 subfolders)
+        > HN F24
+        > HN F26
+        > HN F28
+        > HN H16
+        > HN H18
+        ... +11 more
+      FOLDER: A14 (15 placemarks, 0 subfolders)
+        > HN H10
+        > HN H12
+        > HN H14
+        > HN H2
+        > HN H4
+        ... +10 more
+      FOLDER: A15 (16 placemarks, 0 subfolders)
+        > HN I  I8
+        > HN I10
+        > HN I12
+        > HN I14
+        > HN I16
+        ... +11 more
+      FOLDER: A16 (16 placemarks, 0 subfolders)
+        > HN I18
+        > HN I20
+        > HN I22
+        > HN I24
+        > HN K10
+        ... +11 more
+      FOLDER: A17 (16 placemarks, 0 subfolders)
+        > HN J10
+        > HN J2
+        > HN J4
+        > HN J6
+        > HN J8
+        ... +11 more
+      FOLDER: A18 (15 placemarks, 0 subfolders)
+        > HN J12
+        > HN J14
+        > HN L11
+        > HN L13
+        > HN L15
+        ... +10 more
+      FOLDER: A19 (16 placemarks, 0 subfolders)
+        > HN L10
+        > HN L12
+        > HN L14
+        > HN L16
+        > HN L18
+        ... +11 more
+    FOLDER: HP UNCOVER (0 placemarks, 0 subfolders)
+    FOLDER: EXISTING POLE EMR 7-2.5 (0 placemarks, 0 subfolders)
+    FOLDER: EXISTING POLE EMR 7-3 (0 placemarks, 0 subfolders)
+    FOLDER: EXISTING POLE EMR 7-4 (6 placemarks, 0 subfolders)
+      > MR.RKB.RYGDN-1.P005
+      > MR.RKB.RYGDN-1.P006
+      > MR.RKB.RYGDN-1.P007
+      > MR.RKB.RYGDN-1.P008
+      > MR.RKB.RYGDN-1.P009
+      ... +1 more
+    FOLDER: EXISTING POLE EMR 9-4 (0 placemarks, 0 subfolders)
+    FOLDER: EXISTING POLE PARTNER 7-4 (0 placemarks, 0 subfolders)
+    FOLDER: EXISTING POLE PARTNER 9-4 (0 placemarks, 0 subfolders)
+    FOLDER: NEW POLE 7-2.5 (12 placemarks, 0 subfolders)
+      > MR.RYGDN-2.P002
+      > MR.RYGDN-2.P003
+      > MR.RYGDN-2.P005
+      > MR.RYGDN-2.P008
+      > MR.RYGDN-2.P009
+      ... +7 more
+    FOLDER: NEW POLE 7-3 (18 placemarks, 0 subfolders)
+      > MR.RYGDN-2.P001
+      > MR.RYGDN-2.P004
+      > MR.RYGDN-2.P006
+      > MR.RYGDN-2.P007
+      > MR.RYGDN-2.P010
+      ... +13 more
+    FOLDER: NEW POLE 7-4 (0 placemarks, 0 subfolders)
+    FOLDER: NEW POLE 9-4 (0 placemarks, 0 subfolders)
+    FOLDER: DISTRIBUTION CABLE (1 placemarks, 0 subfolders)
+      > RYGDN-2.020 - LINE A - FO CABLE (48C/4T) - AE - 1601m
+    FOLDER: SLACK HANGER (0 placemarks, 0 subfolders)
+    FOLDER: SLING WIRE (4 placemarks, 0 subfolders)
+      > SLING 1 = 33 M
+      > SLING 2 = 38 M
+      > SLING 3 = 36 M
+      > SLING 4 = 21 M
+  FOLDER: LINE B - FDT 2 (0 placemarks, 17 subfolders)
+    FOLDER: BOUNDARY FAT (7 placemarks, 0 subfolders)
+      > FAT B01
+      > FAT B02
+      > FAT B03
+      > FAT B04
+      > FAT B05
+      ... +2 more
+    FOLDER: FAT (7 placemarks, 0 subfolders)
+      > RYGDN-2.020.B01
+      > RYGDN-2.020.B02
+      > RYGDN-2.020.B03
+      > RYGDN-2.020.B04
+      > RYGDN-2.020.B05
+      ... +2 more
+    FOLDER: HP COVER (0 placemarks, 7 subfolders)
+      FOLDER: B01 (16 placemarks, 0 subfolders)
+        > HN B1
+        > HN B11
+        > HN B11A
+        > HN B3
+        > HN B5
+        ... +11 more
+      FOLDER: B02 (16 placemarks, 0 subfolders)
+        > HN C13
+        > HN C15
+        > HN C17
+        > HN C18
+        > HN C19
+        ... +11 more
+      FOLDER: B03 (16 placemarks, 0 subfolders)
+        > HN C1
+        > HN C3
+        > HN D1
+        > HN D2
+        > HN D4
+        ... +11 more
+      FOLDER: B04 (16 placemarks, 0 subfolders)
+        > HN D11
+        > HN D13
+        > HN D15
+        > HN D17
+        > HN D3
+        ... +11 more
+      FOLDER: B05 (9 placemarks, 0 subfolders)
+        > HN 20
+        > HN 24
+        > HN D19
+        > HN D21
+        > HN E22
+        ... +4 more
+      FOLDER: B06 (16 placemarks, 0 subfolders)
+        > HN E11
+        > HN E13
+        > HN E15
+        > HN E17
+        > HN E19
+        ... +11 more
+      FOLDER: B07 (16 placemarks, 0 subfolders)
+        > HN E1
+        > HN E3
+        > HN E3 04
+        > HN E3 06
+        > HN E3 08
+        ... +11 more
+    FOLDER: HP UNCOVER (0 placemarks, 0 subfolders)
+    FOLDER: EXISTING POLE EMR 7-2.5 (0 placemarks, 0 subfolders)
+    FOLDER: EXISTING POLE EMR 7-3 (0 placemarks, 0 subfolders)
+    FOLDER: EXISTING POLE EMR 7-4 (0 placemarks, 0 subfolders)
+    FOLDER: EXISTING POLE EMR 9-4 (0 placemarks, 0 subfolders)
+    FOLDER: EXISTING POLE PARTNER 7-4 (0 placemarks, 0 subfolders)
+    FOLDER: EXISTING POLE PARTNER 9-4 (0 placemarks, 0 subfolders)
+    FOLDER: NEW POLE 7-2.5 (3 placemarks, 0 subfolders)
+      > MR.RYGDN-2.P040
+      > MR.RYGDN-2.P043
+      > MR.RYGDN-2.P046
+    FOLDER: NEW POLE 7-3 (13 placemarks, 0 subfolders)
+      > MR.RYGDN-2.P031
+      > MR.RYGDN-2.P032
+      > MR.RYGDN-2.P033
+      > MR.RYGDN-2.P034
+      > MR.RYGDN-2.P035
+      ... +8 more
+    FOLDER: NEW POLE 7-4 (0 placemarks, 0 subfolders)
+    FOLDER: NEW POLE 9-4 (0 placemarks, 0 subfolders)
+    FOLDER: DISTRIBUTION CABLE (1 placemarks, 0 subfolders)
+      > RYGDN-2.020 - LINE B - FO CABLE (24C/2T) - AE - 727m
+    FOLDER: SLACK HANGER (0 placemarks, 0 subfolders)
+    FOLDER: SLING WIRE (1 placemarks, 0 subfolders)
+      > SLING 1 = 17 M

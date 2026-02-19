@@ -1,0 +1,1230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KML Converter & Automation Suite</title>
+    <meta name="description" content="Advanced KML Tools: Convert, Calculate, Automate.">
+
+    <!-- Fonts: Outfit (Modern Sans) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            500: '#0ea5e9', // Sky blue
+                            600: '#0284c7',
+                            700: '#0369a1',
+                            900: '#0c4a6e',
+                        },
+                        dark: {
+                            900: '#0f172a', // Slate 900
+                            800: '#1e293b',
+                            700: '#334155',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Icons (Phosphor Icons - cleaner than FontAwesome) -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <style>
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #1e293b;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #475569;
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #64748b;
+        }
+
+        /* Glassmorphism Utilities */
+        .glass {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .glass-sidebar {
+            background: rgba(15, 23, 42, 0.95);
+            backdrop-filter: blur(20px);
+            border-right: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .gradient-text {
+            background: linear-gradient(135deg, #38bdf8, #818cf8);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Hide generic file input */
+        input[type="file"] {
+            display: none;
+        }
+
+        /* Spinner */
+        .spinner {
+            border: 3px solid rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            border-top: 3px solid #38bdf8;
+            width: 24px;
+            height: 24px;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+        /* Page Transitions */
+        .page {
+            display: none;
+            opacity: 0;
+            transition: opacity 0.3s ease-in-out;
+        }
+
+        .page.active {
+            display: block;
+            opacity: 1;
+        }
+    </style>
+    <!-- Load Scoped Styles for DWG Automation (if needed, but we try to override with Tailwind) -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/dwg_style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/legacy_tools.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/legacy_tools.css') }}">
+
+    <!-- Leaflet Map -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+</head>
+
+<body
+    class="bg-dark-900 text-slate-200 antialiased overflow-hidden flex h-screen selection:bg-brand-500 selection:text-white">
+
+    <!-- SIDEBAR -->
+    <aside
+        class="glass-sidebar w-64 flex flex-col fixed inset-y-0 left-0 z-50 transform transition-transform duration-300 -translate-x-full md:relative md:translate-x-0"
+        id="sidebar">
+        <!-- Brand -->
+        <div class="h-20 flex items-center px-6 border-b border-white/5">
+            <div
+                class="w-10 h-10 rounded-xl bg-gradient-to-br from-brand-500 to-indigo-600 flex items-center justify-center shadow-lg shadow-brand-500/20 mr-3">
+                <i class="ph-bold ph-polygon text-white text-xl"></i>
+            </div>
+            <div>
+                <h1 class="font-bold text-lg leading-tight tracking-tight">KML<span
+                        class="text-brand-500">toAUTOCD</span>
+                </h1>
+                <p class="text-xs text-slate-500 font-medium">by TUBAGUSZ</p>
+            </div>
+        </div>
+
+        <!-- Navigation -->
+        <nav class="flex-1 overflow-y-auto py-6 px-3 space-y-1">
+            <p class="px-3 text-xs font-bold text-slate-500 uppercase tracking-wider mb-2">Main Menu</p>
+
+            <button onclick="showPage('dashboard')"
+                class="nav-item w-full flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium transition-all duration-200 hover:bg-white/5 hover:text-white text-slate-400 active group"
+                data-page="dashboard">
+                <i class="ph-duotone ph-squares-four text-xl group-[.active]:text-brand-500"></i>
+                <span>Dashboard</span>
+            </button>
+
+            <button onclick="showPage('converter')"
+                class="nav-item w-full flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium transition-all duration-200 hover:bg-white/5 hover:text-white text-slate-400 group"
+                data-page="converter">
+                <i class="ph-duotone ph-file-csv text-xl group-[.active]:text-brand-500"></i>
+                <span>KML to Excel/CSV</span>
+            </button>
+
+            <button onclick="showPage('dwg-automation')"
+                class="nav-item w-full flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium transition-all duration-200 hover:bg-white/5 hover:text-white text-slate-400 group"
+                data-page="dwg-automation">
+                <i class="ph-duotone ph-blueprint text-xl group-[.active]:text-brand-500"></i>
+                <span>KML to AutoCAD</span>
+            </button>
+
+            <a href="/rules"
+                class="nav-item w-full flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium transition-all duration-200 hover:bg-white/5 hover:text-white text-slate-400 group">
+                <i class="ph-duotone ph-gear text-xl group-hover:text-brand-500"></i>
+                <span>Rule Manager</span>
+            </a>
+
+            <p class="px-3 text-xs font-bold text-slate-500 uppercase tracking-wider mt-6 mb-2">Tools</p>
+
+            <button onclick="showPage('homepass')"
+                class="nav-item w-full flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium transition-all duration-200 hover:bg-white/5 hover:text-white text-slate-400 group"
+                data-page="homepass">
+                <i class="ph-duotone ph-database text-xl group-[.active]:text-brand-500"></i>
+                <span>Homepass DB</span>
+            </button>
+
+            <button onclick="showPage('pole-gen')"
+                class="nav-item w-full flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium transition-all duration-200 hover:bg-white/5 hover:text-white text-slate-400 group"
+                data-page="pole-gen">
+                <i class="ph-duotone ph-flag-banner text-xl group-[.active]:text-brand-500"></i>
+                <span>Pole Generator</span>
+            </button>
+
+            <button onclick="showPage('cable-calc')"
+                class="nav-item w-full flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium transition-all duration-200 hover:bg-white/5 hover:text-white text-slate-400 group"
+                data-page="cable-calc">
+                <i class="ph-duotone ph-calculator text-xl group-[.active]:text-brand-500"></i>
+                <span>Cable Calculator</span>
+            </button>
+
+            <button onclick="showPage('boundary-gen')"
+                class="nav-item w-full flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium transition-all duration-200 hover:bg-white/5 hover:text-white text-slate-400 group"
+                data-page="boundary-gen">
+                <i class="ph-duotone ph-bounding-box text-xl group-[.active]:text-brand-500"></i>
+                <span>Boundary Generator</span>
+            </button>
+
+            <button onclick="showPage('renamer')"
+                class="nav-item w-full flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium transition-all duration-200 hover:bg-white/5 hover:text-white text-slate-400 group"
+                data-page="renamer">
+                <i class="ph-duotone ph-pencil-simple text-xl group-[.active]:text-brand-500"></i>
+                <span>HP Renamer</span>
+            </button>
+
+            <button onclick="openSettings()"
+                class="nav-item w-full flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium transition-all duration-200 hover:bg-white/5 hover:text-white text-slate-400 group">
+                <i class="ph-duotone ph-gear-six text-xl group-hover:text-brand-500"></i>
+                <span>Settings</span>
+            </button>
+        </nav>
+
+        <!-- Profile/Footer -->
+        <div class="p-4 border-t border-white/5">
+            <div class="glass rounded-xl p-3 flex items-center gap-3">
+                <div class="w-8 h-8 rounded-full bg-slate-700 flex items-center justify-center text-xs font-bold">U
+                </div>
+                <div>
+                    <p class="text-sm font-medium text-white">User</p>
+                    <p class="text-xs text-slate-500">Pro License</p>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main
+        class="flex-1 flex flex-col h-screen relative z-0 overflow-hidden bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-slate-800 via-dark-900 to-black">
+
+        <!-- Mobile Header -->
+        <header class="md:hidden h-16 flex items-center justify-between px-4 glass border-b border-white/5 z-40">
+            <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded-lg bg-brand-500 flex items-center justify-center">
+                    <i class="ph-bold ph-polygon text-white"></i>
+                </div>
+                <span class="font-bold text-lg">KMLtoAUTOCD</span>
+            </div>
+            <button onclick="toggleSidebar()" class="text-slate-400 hover:text-white">
+                <i class="ph-bold ph-list text-2xl"></i>
+            </button>
+        </header>
+
+        <!-- Scrollable Content -->
+        <div class="flex-1 overflow-auto p-6 scrollbar-hide">
+
+            <!-- Dashboard View -->
+            <div id="dashboard" class="page active max-w-7xl mx-auto">
+                <div class="mb-8">
+                    <h2 class="text-2xl font-bold text-white mb-2">Welcome Back</h2>
+                    <p class="text-slate-400">Manage your KML conversions and automation projects.</p>
+                </div>
+
+                <!-- Stats/Quick Actions Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                    <div onclick="showPage('dwg-automation')"
+                        class="glass p-6 rounded-2xl border border-white/5 hover:border-brand-500/50 transition cursor-pointer group">
+                        <div
+                            class="w-12 h-12 rounded-xl bg-blue-500/10 flex items-center justify-center mb-4 group-hover:bg-blue-500/20 transition">
+                            <i class="ph-duotone ph-blueprint text-3xl text-blue-400"></i>
+                        </div>
+                        <h3 class="font-bold text-lg text-white mb-1">KML to AutoCAD</h3>
+                        <p class="text-sm text-slate-400">Generate DXF/LISP with auto-routing.</p>
+                    </div>
+
+                    <div onclick="showPage('converter')"
+                        class="glass p-6 rounded-2xl border border-white/5 hover:border-green-500/50 transition cursor-pointer group">
+                        <div
+                            class="w-12 h-12 rounded-xl bg-green-500/10 flex items-center justify-center mb-4 group-hover:bg-green-500/20 transition">
+                            <i class="ph-duotone ph-file-csv text-3xl text-green-400"></i>
+                        </div>
+                        <h3 class="font-bold text-lg text-white mb-1">KML to Excel</h3>
+                        <p class="text-sm text-slate-400">Convert placemarks to CSV/Excel reports.</p>
+                    </div>
+
+                    <div onclick="showPage('boundary-gen')"
+                        class="glass p-6 rounded-2xl border border-white/5 hover:border-purple-500/50 transition cursor-pointer group">
+                        <div
+                            class="w-12 h-12 rounded-xl bg-purple-500/10 flex items-center justify-center mb-4 group-hover:bg-purple-500/20 transition">
+                            <i class="ph-duotone ph-bounding-box text-3xl text-purple-400"></i>
+                        </div>
+                        <h3 class="font-bold text-lg text-white mb-1">Boundary Gen</h3>
+                        <p class="text-sm text-slate-400">Create boundaries from homepass clusters.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- KML Converter View -->
+            <div id="converter" class="page max-w-4xl mx-auto">
+                <div class="text-center mb-10">
+                    <h2 class="text-3xl font-bold text-white mb-3">KML Converter</h2>
+                    <p class="text-slate-400">Transform KML/KMZ files into structured Excel or CSV formats.</p>
+                </div>
+
+                <div class="glass rounded-2xl p-8 border border-white/10 shadow-2xl">
+                    <!-- Dropzone -->
+                    <div id="dropzone"
+                        class="border-2 border-dashed border-slate-600 rounded-xl p-10 text-center transition-all hover:border-brand-500 hover:bg-brand-500/5 group cursor-pointer"
+                        onclick="document.getElementById('fileInput').click()">
+                        <input type="file" id="fileInput" name="file" accept=".kml,.kmz">
+                        <div
+                            class="w-16 h-16 rounded-full bg-slate-800 mx-auto flex items-center justify-center mb-4 group-hover:scale-110 transition">
+                            <i class="ph-duotone ph-cloud-arrow-up text-3xl text-brand-400"></i>
+                        </div>
+                        <h3 class="text-lg font-medium text-white mb-1">Click to upload KML/KMZ</h3>
+                        <p class="text-sm text-slate-500">or drag and drop file here</p>
+                        <p id="fileName" class="text-sm text-brand-400 mt-3 font-medium hidden"></p>
+                    </div>
+
+                    <!-- Actions -->
+                    <div class="mt-8 grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-400 mb-2">Output Format</label>
+                            <select id="convertFormat"
+                                class="w-full bg-dark-800 border border-slate-600 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-brand-500 transition">
+                                <option value="xlsx">Excel (.xlsx)</option>
+                                <option value="csv">CSV (.csv)</option>
+                            </select>
+                        </div>
+                        <div class="flex items-end">
+                            <button id="btn-convert" onclick="processFile('convert')"
+                                class="w-full bg-gradient-to-r from-brand-600 to-brand-500 hover:from-brand-500 hover:to-brand-400 text-white font-bold py-3 px-6 rounded-lg shadow-lg shadow-brand-500/20 transition-all transform hover:scale-[1.02] active:scale-[0.98]">
+                                <i class="ph-bold ph-lightning mr-2"></i> Convert Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DWG Automation View -->
+            <div id="dwg-automation" class="page max-w-5xl mx-auto">
+                <div class="flex items-center justify-between mb-8">
+                    <div>
+                        <h2 class="text-2xl font-bold text-white mb-1">AutoCAD Automation</h2>
+                        <p class="text-slate-400">Generate DXF drawings and AutoLISP scripts.</p>
+                    </div>
+                    <div class="flex gap-2">
+                        <button onclick="showPage('rules')"
+                            class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 text-sm border border-slate-700 transition">
+                            <i class="ph-bold ph-gear mr-1"></i> Configure Rules
+                        </button>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                    <!-- Config Panel -->
+                    <div class="lg:col-span-1 space-y-6">
+                        <div class="glass p-6 rounded-2xl border border-white/5">
+                            <h3 class="text-lg font-bold text-white mb-4 flex items-center">
+                                <i class="ph-duotone ph-sliders-horizontal text-brand-400 mr-2"></i> Project Details
+                            </h3>
+                            <div class="space-y-4">
+                                <div>
+                                    <label class="block text-xs font-semibold text-slate-500 uppercase mb-1">Project
+                                        Name</label>
+                                    <input type="text" id="projName" value="FTTH Project"
+                                        class="w-full bg-dark-800 border border-slate-700 rounded-lg px-3 py-2 text-sm text-white focus:border-brand-500 focus:outline-none">
+                                </div>
+                                <div>
+                                    <label
+                                        class="block text-xs font-semibold text-slate-500 uppercase mb-1">Location</label>
+                                    <input type="text" id="projLoc" value="City, Region"
+                                        class="w-full bg-dark-800 border border-slate-700 rounded-lg px-3 py-2 text-sm text-white focus:border-brand-500 focus:outline-none">
+                                </div>
+                                <div>
+                                    <label
+                                        class="block text-xs font-semibold text-slate-500 uppercase mb-1">Designer</label>
+                                    <input type="text" id="projDesigner" value="Planner"
+                                        class="w-full bg-dark-800 border border-slate-700 rounded-lg px-3 py-2 text-sm text-white focus:border-brand-500 focus:outline-none">
+                                </div>
+                                <div>
+                                    <label
+                                        class="block text-xs font-semibold text-slate-500 uppercase mb-1">Scale</label>
+                                    <input type="number" id="dxfScale" value="1.0" step="0.1"
+                                        class="w-full bg-dark-800 border border-slate-700 rounded-lg px-3 py-2 text-sm text-white focus:border-brand-500 focus:outline-none">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="glass p-6 rounded-2xl border border-white/5">
+                            <h3 class="text-lg font-bold text-white mb-4 flex items-center">
+                                <i class="ph-duotone ph-toggle-left text-brand-400 mr-2"></i> Options
+                            </h3>
+                            <div class="space-y-3">
+                                <label
+                                    class="flex items-center p-3 rounded-lg bg-white/5 border border-white/5 hover:border-brand-500/30 transition cursor-pointer">
+                                    <input type="checkbox" id="fetchRoadsParams"
+                                        class="w-4 h-4 text-brand-500 rounded bg-dark-800 border-slate-600 focus:ring-offset-dark-900 focus:ring-brand-500">
+                                    <span class="ml-3 text-sm text-slate-300">Fetch Roads (OSM)</span>
+                                </label>
+                                <label
+                                    class="flex items-center p-3 rounded-lg bg-white/5 border border-white/5 hover:border-brand-500/30 transition cursor-pointer">
+                                    <input type="checkbox" id="dxfUseAi"
+                                        class="w-4 h-4 text-brand-500 rounded bg-dark-800 border-slate-600 focus:ring-offset-dark-900 focus:ring-brand-500">
+                                    <span class="ml-3 text-sm text-slate-300">Smart Routing (AI)</span>
+                                </label>
+                                <div id="dxfAiStatus" class="hidden text-xs text-brand-400 pl-1">
+                                    <i class="ph-fill ph-check-circle"></i> AI Service Available
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Action Panel -->
+                    <div class="lg:col-span-2">
+                        <div class="glass p-8 rounded-2xl border border-white/10 h-full flex flex-col">
+                            <!-- File Upload (Reused Logic) -->
+                            <div id="dropzone-dwg"
+                                class="flex-1 border-2 border-dashed border-slate-700 rounded-xl flex flex-col justify-center items-center p-8 text-center transition-all hover:border-brand-500 hover:bg-brand-500/5 group cursor-pointer mb-6"
+                                onclick="document.getElementById('fileInput').click()">
+                                <div
+                                    class="w-20 h-20 rounded-full bg-brand-500/10 flex items-center justify-center mb-4 group-hover:scale-110 transition">
+                                    <i class="ph-duotone ph-file-dxf text-4xl text-brand-400"></i>
+                                </div>
+                                <h3 class="text-xl font-bold text-white mb-2">Upload KML Source</h3>
+                                <p class="text-sm text-slate-500 max-w-sm">Drag & drop your KML/KMZ file here to start
+                                    automation.</p>
+                                <p id="fileName-dwg"
+                                    class="text-sm text-brand-400 mt-4 font-bold bg-brand-500/10 px-4 py-1 rounded-full hidden">
+                                </p>
+                            </div>
+
+                            <div class="grid grid-cols-2 gap-4">
+                                <button id="btn-dxf" onclick="processFile('generate-dxf')"
+                                    class="bg-blue-600 hover:bg-blue-500 text-white font-bold py-4 px-6 rounded-xl shadow-lg shadow-blue-500/20 transition flex items-center justify-center">
+                                    <i class="ph-bold ph-file-dxf mr-2 text-xl"></i> Generate DXF
+                                </button>
+                                <button id="btn-lisp" onclick="processFile('generate-lisp')"
+                                    class="bg-purple-600 hover:bg-purple-500 text-white font-bold py-4 px-6 rounded-xl shadow-lg shadow-purple-500/20 transition flex items-center justify-center">
+                                    <i class="ph-bold ph-code mr-2 text-xl"></i> Generate AutoLISP
+                                </button>
+                            </div>
+
+                            <!-- Logs Console -->
+                            <div class="mt-6 bg-black/50 rounded-xl p-4 font-mono text-xs text-slate-400 h-40 overflow-y-auto border border-white/5"
+                                id="log-console">
+                                <div class="text-slate-500 italic">> System Ready...</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Homepass Database View -->
+            <div id="homepass" class="page max-w-4xl mx-auto">
+                <div class="text-center mb-8">
+                    <h2 class="text-2xl font-bold text-white mb-2">Homepass Database</h2>
+                    <p class="text-slate-400">Generate Homepass Database from KML files.</p>
+                </div>
+
+                <div class="glass rounded-2xl p-8 border border-white/10">
+                    <div class="legacy-upload-zone" onclick="document.getElementById('hpKmlInput').click()">
+                        <div class="text-4xl mb-3">📂</div>
+                        <div class="font-bold text-lg text-white">Upload KML File</div>
+                        <div class="text-sm text-slate-400 mb-4">Click to browse .kml/.kmz files</div>
+                        <input type="file" id="hpKmlInput" accept=".kml,.kmz" hidden>
+                    </div>
+                    <div id="hpFileName" class="mt-2 text-center text-sm text-sky-400"></div>
+
+                    <button class="btn-legacy w-full mt-6" onclick="generateHpDb()">
+                        <span>🛠️ Generate Database</span>
+                    </button>
+
+                    <div id="hpLoading" class="hidden mt-4 text-center text-slate-400">Processing...</div>
+                    <div id="hpError" class="hidden mt-4 text-center text-red-400 text-sm"></div>
+                </div>
+
+                <div id="hpResult" class="hidden glass rounded-2xl p-8 border border-white/10 mt-6 text-center">
+                    <h3 class="text-xl font-bold text-green-400 mb-4">🎉 Database Generated!</h3>
+                    <button class="btn-legacy green" onclick="downloadHpDb()">
+                        <span>📊 Download Excel Database</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Pole Generator View -->
+            <div id="pole-gen" class="page max-w-4xl mx-auto">
+                <div class="text-center mb-8">
+                    <h2 class="text-2xl font-bold text-white mb-2">Pole Generator</h2>
+                    <p class="text-slate-400">Automate pole placement along KML routes.</p>
+                </div>
+
+                <div class="glass rounded-2xl p-8 border border-white/10">
+                    <div class="legacy-upload-zone mb-6" onclick="document.getElementById('poleKmlInput').click()">
+                        <div class="text-4xl mb-3">🚩</div>
+                        <div class="font-bold text-lg text-white">Upload KML Route</div>
+                        <p class="text-xs text-slate-500">LineString routes required</p>
+                        <input type="file" id="poleKmlInput" accept=".kml,.kmz" hidden>
+                    </div>
+                    <div id="poleFileName" class="text-center text-sm text-sky-400 mb-4"></div>
+
+                    <div class="grid-3 mb-6">
+                        <div class="calc-field">
+                            <label>Distance (m)</label>
+                            <input type="number" id="poleDistance" value="50" min="5" step="1">
+                        </div>
+                        <div class="calc-field">
+                            <label>Prefix</label>
+                            <select id="polePrefix">
+                                <option value="TE">TE (Existing)</option>
+                                <option value="TN">TN (New)</option>
+                            </select>
+                        </div>
+                        <div class="calc-field">
+                            <label>Angle (°)</label>
+                            <input type="number" id="poleAngle" value="25" min="5" max="90">
+                        </div>
+                    </div>
+
+                    <button class="btn-legacy w-full" onclick="generatePolesUI()">
+                        <span>⚡ Generate Poles</span>
+                    </button>
+
+                    <div id="poleLoading" class="hidden mt-4 text-center text-slate-400">Processing...</div>
+                    <div id="poleError" class="hidden mt-4 text-center text-red-400 text-sm"></div>
+                </div>
+
+                <div id="poleResult" class="hidden glass rounded-2xl p-8 border border-white/10 mt-6 text-center">
+                    <h3 class="text-xl font-bold text-green-400 mb-2">Success!</h3>
+                    <p id="poleCountText" class="text-slate-400 mb-6"></p>
+                    <button class="btn-legacy green" onclick="downloadPoles()">
+                        <span>📍 Download KML Output</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Cable Calculator View -->
+            <div id="cable-calc" class="page max-w-4xl mx-auto">
+                <div class="text-center mb-8">
+                    <h2 class="text-2xl font-bold text-white mb-2">Cable Calculator</h2>
+                    <p class="text-slate-400">Calculate FTTH cable lengths with slack and tolerance.</p>
+                </div>
+
+                <div class="glass rounded-2xl p-8 border border-white/10">
+                    <div class="grid-2 mb-4">
+                        <div class="calc-field">
+                            <label>Project Code</label>
+                            <input type="text" id="calcKodeProyek" placeholder="BLRJ-03.050">
+                        </div>
+                        <div class="calc-field">
+                            <label>Line Name</label>
+                            <input type="text" id="calcNamaLine" placeholder="CABLE LINE A">
+                        </div>
+                    </div>
+
+                    <div class="grid-2 mb-6">
+                        <div class="calc-field">
+                            <label>Cable Type</label>
+                            <select id="calcTipeKabel">
+                                <option value="FO 24C/2T">FO 24C/2T</option>
+                                <option value="FO 48C/4T">FO 48C/4T</option>
+                                <option value="FO 96C/8T">FO 96C/8T</option>
+                                <option value="FO 144C/12T">FO 144C/12T</option>
+                                <option value="FO 288C/24T">FO 288C/24T</option>
+                            </select>
+                        </div>
+                        <div class="calc-field">
+                            <label>Install Type</label>
+                            <select id="calcJenisKabel">
+                                <option value="AE">AE (Aerial)</option>
+                                <option value="UG">UG (Underground)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="h-px bg-white/10 my-6"></div>
+
+                    <div class="grid-3 mb-6">
+                        <div class="calc-field">
+                            <label>Route Length (m)</label>
+                            <input type="number" id="calcRoute" value="0" min="0">
+                        </div>
+                        <div class="calc-field">
+                            <label>Slack FDT (unit)</label>
+                            <input type="number" id="calcSlackFDT" value="1" min="0">
+                        </div>
+                        <div class="calc-field">
+                            <label>Slack FAT (unit)</label>
+                            <input type="number" id="calcSlackFAT" value="0" min="0">
+                        </div>
+                    </div>
+
+                    <div class="grid-2 mb-6">
+                        <div class="calc-field">
+                            <label>Slack Length (m/unit)</label>
+                            <input type="number" id="calcPerUnit" value="20" min="0">
+                        </div>
+                        <div class="calc-field">
+                            <label>Tolerance (%)</label>
+                            <input type="number" id="calcToleransi" value="5" min="0" max="100">
+                        </div>
+                    </div>
+
+                    <button class="btn-legacy w-full" onclick="calculateCable()">
+                        <span>⚡ Calculate Total</span>
+                    </button>
+                </div>
+
+                <div id="cableResult" class="hidden glass rounded-2xl p-8 border border-white/10 mt-6">
+                    <div class="flex justify-between items-center mb-4">
+                        <h3 class="font-bold text-white">Result</h3>
+                        <button class="text-xs bg-slate-700 px-3 py-1 rounded hover:bg-slate-600"
+                            onclick="copyCableResult()">Copy</button>
+                    </div>
+
+                    <div id="cableFormatBox"
+                        class="bg-slate-900/50 p-4 rounded-lg font-mono text-green-400 mb-4 break-all border border-green-500/20">
+                    </div>
+
+                    <div class="text-sm text-slate-400 space-y-2">
+                        <div class="flex justify-between"><span>Route:</span> <span id="cbRoute"
+                                class="text-white"></span></div>
+                        <div class="flex justify-between"><span>Slack:</span> <span id="cbSlack"
+                                class="text-white"></span></div>
+                        <div class="flex justify-between"><span>Tolerance:</span> <span id="cbToleransi"
+                                class="text-white"></span></div>
+                        <div class="h-px bg-white/5 my-2"></div>
+                        <div class="font-bold text-white">Total: <span id="cbTotal" class="text-sky-400"></span></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Boundary Generator View -->
+            <div id="boundary-gen" class="page max-w-4xl mx-auto">
+                <div class="text-center mb-8">
+                    <h2 class="text-2xl font-bold text-white mb-2">Boundary Generator</h2>
+                    <p class="text-slate-400">Generate boundary polygons around homepass clusters.</p>
+                </div>
+
+                <div class="glass rounded-2xl p-8 border border-white/10">
+                    <div class="legacy-upload-zone mb-6" onclick="document.getElementById('bgKmlInput').click()">
+                        <div class="text-4xl mb-3">🕸️</div>
+                        <div class="font-bold text-lg text-white">Upload KML Coordinates</div>
+                        <p class="text-xs text-slate-500">Clusters or placemarks needed</p>
+                        <input type="file" id="bgKmlInput" accept=".kml,.kmz" hidden>
+                    </div>
+                    <div id="bgFileName" class="text-center text-sm text-sky-400 mb-4"></div>
+
+                    <div class="mb-6 flex items-center justify-center gap-2">
+                        <input type="checkbox" id="bgUseAi"
+                            class="w-4 h-4 text-brand-500 rounded bg-dark-800 border-slate-600 focus:ring-offset-dark-900 focus:ring-brand-500">
+                        <label for="bgUseAi" class="text-slate-300">Use AI Optimization</label>
+                    </div>
+
+                    <!-- Log Console -->
+                    <div class="mb-6 bg-black/50 rounded-xl p-4 font-mono text-xs text-slate-400 h-32 overflow-y-auto border border-white/5"
+                        id="bg-log-console">
+                        <div class="text-slate-500 italic">> Ready...</div>
+                    </div>
+
+                    <button class="btn-legacy w-full" onclick="generateBoundariesUI()">
+                        <span>⚡ Generate Boundaries</span>
+                    </button>
+
+                    <div id="bgLoading" class="hidden mt-4 text-center text-slate-400">Processing...</div>
+                    <div id="bgError" class="hidden mt-4 text-center text-red-400 text-sm"></div>
+                </div>
+
+                <div id="bgResult" class="hidden glass rounded-2xl p-8 border border-white/10 mt-6 text-center">
+                    <h3 class="text-xl font-bold text-green-400 mb-2">Success!</h3>
+                    <p id="bgCountText" class="text-slate-400 mb-6"></p>
+
+                    <!-- Map Preview -->
+                    <div id="boundary-map" class="w-full h-96 rounded-xl border border-white/10 mb-6 z-0 relative">
+                    </div>
+
+                    <button class="btn-legacy green" onclick="downloadBoundaries()">
+                        <span>📍 Download Boundaries KML</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Renamer View -->
+            <div id="renamer" class="page max-w-4xl mx-auto">
+                <div class="text-center mb-8">
+                    <h2 class="text-2xl font-bold text-white mb-2">Homepass Renamer</h2>
+                    <p class="text-slate-400">Rename Homepasses (RUMAH->NN, etc) while preserving numbering.</p>
+                </div>
+
+                <div class="glass rounded-2xl p-8 border border-white/10">
+                    <div class="legacy-upload-zone mb-6" onclick="document.getElementById('rnKmlInput').click()">
+                        <div class="text-4xl mb-3">✏️</div>
+                        <div class="font-bold text-lg text-white">Upload KML File</div>
+                        <p class="text-xs text-slate-500">Select .kml or .kmz file</p>
+                        <input type="file" id="rnKmlInput" accept=".kml,.kmz" hidden>
+                    </div>
+                    <div id="rnFileName" class="text-center text-sm text-sky-400 mb-4"></div>
+
+                    <button class="btn-legacy w-full" onclick="renameKmlUI()">
+                        <span>⚡ Rename Homepasses</span>
+                    </button>
+
+                    <div id="rnLoading" class="hidden mt-4 text-center text-slate-400">Processing...</div>
+                    <div id="rnError" class="hidden mt-4 text-center text-red-400 text-sm"></div>
+                </div>
+
+                <div id="rnResult" class="hidden glass rounded-2xl p-8 border border-white/10 mt-6 text-center">
+                    <h3 class="text-xl font-bold text-green-400 mb-2">Success!</h3>
+                    <p id="rnCountText" class="text-slate-400 mb-6"></p>
+                    <button class="btn-legacy green" onclick="downloadRenamedKml()">
+                        <span>📍 Download Renamed KML</span>
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Settings Modal -->
+    <div id="settingsModal" class="fixed inset-0 z-[100] hidden">
+        <div class="absolute inset-0 bg-black/80 backdrop-blur-sm transition-opacity" onclick="closeSettings()"></div>
+        <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-full max-w-md">
+            <div class="glass border border-white/10 rounded-2xl p-6 shadow-2xl">
+                <div class="flex justify-between items-center mb-6">
+                    <h3 class="text-xl font-bold text-white">Settings</h3>
+                    <button onclick="closeSettings()" class="text-slate-400 hover:text-white transition">
+                        <i class="ph-bold ph-x text-lg"></i>
+                    </button>
+                </div>
+
+                <div class="space-y-4">
+                    <div>
+                        <label class="block text-sm font-medium text-slate-400 mb-1">Gemini API Key</label>
+                        <input type="password" id="settingsGeminiKey" placeholder="AIzaSy..."
+                            class="w-full bg-dark-800 border border-slate-600 rounded-lg px-4 py-2.5 text-white focus:outline-none focus:border-brand-500 transition">
+                        <p class="text-xs text-slate-500 mt-1">Required for Smart Boundary & AI features.</p>
+                    </div>
+                </div>
+
+                <div class="mt-8 flex justify-end gap-3">
+                    <button onclick="closeSettings()"
+                        class="px-4 py-2 rounded-lg text-slate-300 hover:bg-white/5 transition text-sm">Cancel</button>
+                    <button onclick="saveSettings()"
+                        class="px-4 py-2 rounded-lg bg-brand-600 hover:bg-brand-500 text-white font-medium transition text-sm shadow-lg shadow-brand-500/20">
+                        Save Changes
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JS Logic -->
+    <script>
+        // Sidebar Toggle
+        const sidebar = document.getElementById('sidebar');
+        function toggleSidebar() {
+            sidebar.classList.toggle('-translate-x-full');
+        }
+
+        // Navigation
+        function showPage(pageId) {
+            // Hide all pages
+            document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+            // Show target
+            const target = document.getElementById(pageId);
+            if (target) target.classList.add('active');
+
+            // Update active nav state
+            document.querySelectorAll('.nav-item').forEach(btn => {
+                if (btn.dataset.page === pageId) {
+                    btn.classList.add('bg-white/10', 'text-white');
+                    btn.classList.remove('text-slate-400', 'hover:bg-white/5');
+                } else {
+                    btn.classList.remove('bg-white/10', 'text-white');
+                    btn.classList.add('text-slate-400');
+                }
+            });
+
+            // On mobile, close sidebar after click
+            if (window.innerWidth < 768) {
+                sidebar.classList.add('-translate-x-full');
+            }
+        }
+
+        // File Handling
+        const fileInput = document.getElementById('fileInput');
+        fileInput.addEventListener('change', (e) => {
+            const file = e.target.files[0];
+            if (file) {
+                // Update dropzone UI
+                document.getElementById('fileName').textContent = file.name;
+                document.getElementById('fileName').classList.remove('hidden');
+                document.getElementById('fileName-dwg').textContent = file.name;
+                document.getElementById('fileName-dwg').classList.remove('hidden');
+
+                // Upload immediately
+                uploadFile(file);
+            }
+        });
+
+        async function uploadFile(file) {
+            const formData = new FormData();
+            formData.append('file', file);
+
+            pushLog(`📤 Uploading ${file.name}...`);
+
+            try {
+                const res = await fetch('/api/upload-kml', { method: 'POST', body: formData });
+                const data = await res.json();
+                if (data.success) {
+                    pushLog('✅ Upload complete!');
+                } else {
+                    pushLog('❌ Upload failed: ' + data.error);
+                }
+            } catch (e) {
+                pushLog('❌ Error: ' + e.message);
+            }
+        }
+
+        async function processFile(action) {
+            // Mapping actions to API endpoints if needed
+            let endpoint = '/api/generate-dxf';
+            let body = {};
+
+            if (action === 'convert') {
+                // Legacy convert logic (submit form) or new API?
+                // For now let's reuse old form submission logic if simple
+                // But we want to be modern. Ideally we have a /api/convert endpoint
+                pushLog('⚠️ Excel conversion not fully ported to new UI yet.');
+                return;
+            }
+
+            if (action === 'generate-dxf') endpoint = '/api/generate-dxf';
+            if (action === 'generate-lisp') endpoint = '/api/generate-lisp';
+
+            // Build body
+            if (action.includes('generate')) {
+                body = {
+                    project_name: document.getElementById('projName').value,
+                    location: document.getElementById('projLoc').value,
+                    designer: document.getElementById('projDesigner').value,
+                    dxf_scale: document.getElementById('dxfScale').value,
+                    fetch_roads: document.getElementById('fetchRoadsParams').checked,
+                    use_ai: document.getElementById('dxfUseAi') ? document.getElementById('dxfUseAi').checked : false
+                };
+            }
+
+            const btnId = action === 'generate-dxf' ? 'btn-dxf' : (action === 'generate-lisp' ? 'btn-lisp' : 'btn-convert');
+            const btn = document.getElementById(btnId);
+            const originalText = btn.innerHTML;
+            btn.innerHTML = '<i class="ph-bold ph-spinner animate-spin mr-2"></i> Processing...';
+            btn.disabled = true;
+
+            try {
+                const res = await fetch(endpoint, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(body)
+                });
+                const data = await res.json();
+
+                if (data.success && data.download_url) {
+                    pushLog(`🎉 Success! Downloading ${data.filename}...`);
+                    window.location.href = data.download_url;
+                } else {
+                    pushLog(`❌ Error: ${data.error || 'Unknown error'}`);
+                }
+
+            } catch (e) {
+                pushLog(`❌ Request failed: ${e.message}`);
+            } finally {
+                btn.innerHTML = originalText;
+                btn.disabled = false;
+            }
+        }
+
+        // Live Logs (SSE)
+        function initLogs() {
+            const evtSource = new EventSource("/api/logs");
+            evtSource.onmessage = function (event) {
+                pushLog(event.data);
+            };
+        }
+
+        function pushLog(msg) {
+            const consoleEl = document.getElementById('log-console');
+            if (consoleEl) {
+                const line = document.createElement('div');
+                line.innerHTML = `<span class="text-slate-500">[${new Date().toLocaleTimeString()}]</span> ${msg}`;
+                consoleEl.appendChild(line);
+                consoleEl.scrollTop = consoleEl.scrollHeight;
+            }
+        }
+
+        // Start
+        initLogs();
+
+        // === RESTORED TOOLS LOGIC ===
+
+        // --- HOMEPASS DATABASE ---
+        let currentHpToken = null;
+        async function generateHpDb() {
+            const kmlFile = document.getElementById('hpKmlInput').files[0];
+            if (!kmlFile) { alert("Please select KML file"); return; }
+
+            document.getElementById('hpLoading').classList.remove('hidden');
+            document.getElementById('hpError').classList.add('hidden');
+            document.getElementById('hpResult').classList.add('hidden');
+
+            const formData = new FormData();
+            formData.append('kml_file', kmlFile);
+
+            try {
+                const response = await fetch('/generate_homepass_db', { method: 'POST', body: formData });
+                const result = await response.json();
+                if (result.error) throw new Error(result.error);
+
+                currentHpToken = result.token;
+                document.getElementById('hpResult').classList.remove('hidden');
+            } catch (e) {
+                document.getElementById('hpError').innerText = e.message;
+                document.getElementById('hpError').classList.remove('hidden');
+            } finally {
+                document.getElementById('hpLoading').classList.add('hidden');
+            }
+        }
+        function downloadHpDb() {
+            if (currentHpToken) window.location.href = `/download_homepass_db/${currentHpToken}`;
+        }
+
+        // --- POLE GENERATOR ---
+        let currentPoleToken = null;
+        async function generatePolesUI() {
+            const kmlFile = document.getElementById('poleKmlInput').files[0];
+            if (!kmlFile) { alert('Select KML file'); return; }
+
+            document.getElementById('poleLoading').classList.remove('hidden');
+            document.getElementById('poleError').classList.add('hidden');
+            document.getElementById('poleResult').classList.add('hidden');
+
+            const formData = new FormData();
+            formData.append('kml_file', kmlFile);
+            formData.append('distance', document.getElementById('poleDistance').value);
+            formData.append('prefix', document.getElementById('polePrefix').value);
+            formData.append('angle_threshold', document.getElementById('poleAngle').value);
+
+            try {
+                const response = await fetch('/generate_poles', { method: 'POST', body: formData });
+                const result = await response.json();
+                if (result.error) throw new Error(result.error);
+
+                currentPoleToken = result.token;
+                document.getElementById('poleCountText').textContent = `Total ${result.pole_count} poles generated.`;
+                document.getElementById('poleResult').classList.remove('hidden');
+            } catch (e) {
+                document.getElementById('poleError').innerText = e.message;
+                document.getElementById('poleError').classList.remove('hidden');
+            } finally {
+                document.getElementById('poleLoading').classList.add('hidden');
+            }
+        }
+        function downloadPoles() {
+            if (currentPoleToken) window.location.href = `/download_poles/${currentPoleToken}`;
+        }
+
+        // --- CABLE CALCULATOR ---
+        let lastCableText = '';
+        function calculateCable() {
+            const kode = document.getElementById('calcKodeProyek').value.trim();
+            const line = document.getElementById('calcNamaLine').value.trim();
+            const tipe = document.getElementById('calcTipeKabel').value;
+            const jenis = document.getElementById('calcJenisKabel').value;
+            const route = parseFloat(document.getElementById('calcRoute').value) || 0;
+            const slackFDT = parseInt(document.getElementById('calcSlackFDT').value) || 0;
+            const slackFAT = parseInt(document.getElementById('calcSlackFAT').value) || 0;
+            const perUnit = parseFloat(document.getElementById('calcPerUnit').value) || 20;
+            const tolPct = parseFloat(document.getElementById('calcToleransi').value) || 5;
+
+            if (route <= 0) { alert('Route must be > 0'); return; }
+
+            const totalSlackUnits = slackFDT + slackFAT;
+            const slackM = totalSlackUnits * perUnit;
+            const subtotal = route + slackM;
+            const toleransiM = subtotal * (tolPct / 100);
+            const totalLength = Math.ceil(subtotal + toleransiM);
+
+            const slackParts = [];
+            if (slackFDT > 0) slackParts.push(`${slackFDT} slack FDT`);
+            if (slackFAT > 0) slackParts.push(`${slackFAT} slack FAT`);
+            const slackDesc = `${totalSlackUnits} unit (${slackParts.join(' & ')}) @${perUnit} m`;
+
+            const formatParts = [];
+            if (kode) formatParts.push(kode);
+            if (line) formatParts.push(line);
+            formatParts.push(`(${tipe})`);
+            formatParts.push(jenis);
+            formatParts.push(`${totalLength}m`);
+            const formatStr = formatParts.join(' - ');
+
+            document.getElementById('cableFormatBox').textContent = formatStr;
+            document.getElementById('cbRoute').textContent = `${route} m`;
+            document.getElementById('cbSlack').textContent = `${slackDesc} = ${slackM} m`;
+            document.getElementById('cbToleransi').textContent = `${tolPct}%`;
+            document.getElementById('cbTotal').textContent = `${totalLength}m`;
+
+            document.getElementById('cableResult').classList.remove('hidden');
+
+            lastCableText = `Format:\n${formatStr}\n\nDeskripsi :\nTotal Route    : ${route} m\nTotal Slack    : ${slackDesc} = ${slackM} m\nToleransi      : ${tolPct}%\nTotal Length Cable : ${route} + ${slackM} = ${subtotal} m + (${subtotal}m x ${tolPct}%) = ${totalLength}m`;
+        }
+        function copyCableResult() {
+            if (!lastCableText) return;
+            navigator.clipboard.writeText(lastCableText).then(() => {
+                alert('Copied to clipboard!');
+            });
+        }
+
+    </script>
+    <script>
+        // --- RENAMER ---
+        let currentRnToken = null;
+
+        if (document.getElementById('rnKmlInput')) {
+            document.getElementById('rnKmlInput').addEventListener('change', function () {
+                if (this.files[0]) document.getElementById('rnFileName').innerText = this.files[0].name;
+            });
+        }
+
+        async function renameKmlUI() {
+            const kmlFile = document.getElementById('rnKmlInput').files[0];
+            if (!kmlFile) { alert('Select KML file'); return; }
+
+            document.getElementById('rnLoading').classList.remove('hidden');
+            document.getElementById('rnError').classList.add('hidden');
+            document.getElementById('rnResult').classList.add('hidden');
+
+            const formData = new FormData();
+            formData.append('kml_file', kmlFile);
+
+            try {
+                const response = await fetch('/rename_kml', { method: 'POST', body: formData });
+                const result = await response.json();
+                if (result.error) throw new Error(result.error);
+
+                currentRnToken = result.token;
+                document.getElementById('rnCountText').textContent = `Renamed ${result.renamed_count} items.`;
+                document.getElementById('rnResult').classList.remove('hidden');
+            } catch (e) {
+                document.getElementById('rnError').innerText = e.message;
+                document.getElementById('rnError').classList.remove('hidden');
+            } finally {
+                document.getElementById('rnLoading').classList.add('hidden');
+            }
+        }
+        function downloadRenamedKml() {
+            if (currentRnToken) window.location.href = `/download_renamed/${currentRnToken}`;
+        }
+
+        // --- BOUNDARY GENERATOR ---
+        let currentBgToken = null;
+
+        // File Input Listeners
+        if (document.getElementById('bgKmlInput')) {
+            document.getElementById('bgKmlInput').addEventListener('change', function () {
+                if (this.files[0]) document.getElementById('bgFileName').innerText = this.files[0].name;
+            });
+        }
+
+        async function generateBoundariesUI() {
+            const kmlFile = document.getElementById('bgKmlInput').files[0];
+            if (!kmlFile) { alert('Select KML file'); return; }
+
+            document.getElementById('bgLoading').classList.remove('hidden');
+            document.getElementById('bgError').classList.add('hidden');
+            document.getElementById('bgResult').classList.add('hidden');
+
+            const formData = new FormData();
+            formData.append('kml_file', kmlFile);
+            const useAi = document.getElementById('bgUseAi').checked;
+            formData.append('use_ai', useAi);
+
+            try {
+                const response = await fetch('/generate_boundaries', { method: 'POST', body: formData });
+                const result = await response.json();
+                if (result.error) throw new Error(result.error);
+
+                currentBgToken = result.token;
+                document.getElementById('bgCountText').textContent = `Generated ${result.boundary_count} boundaries.`;
+                currentBgToken = result.token;
+                document.getElementById('bgCountText').textContent = `Generated ${result.boundary_count} boundaries.`;
+                document.getElementById('bgResult').classList.remove('hidden');
+
+                // Render Map
+                if (result.geojson) {
+                    initMap(result.geojson);
+                }
+            } catch (e) {
+                document.getElementById('bgError').innerText = e.message;
+                document.getElementById('bgError').classList.remove('hidden');
+            } finally {
+                document.getElementById('bgLoading').classList.add('hidden');
+                // stop listening to logs? (optional, eventSource is global or handled elsewhere)
+            }
+        }
+
+        // Global Log Stream Listener (SSE)
+        const logSource = new EventSource('/api/logs');
+        logSource.onmessage = function (event) {
+            const data = JSON.parse(event.data);
+            if (data.message) {
+                // Determine which console to append to based on page visibility?
+                // Or just append to all consoles that exist
+
+                // 1. Main Dashboard Console
+                const mainConsole = document.getElementById('log-console');
+                if (mainConsole) {
+                    const div = document.createElement('div');
+                    div.textContent = data.message;
+                    div.classList.add('mb-1', 'text-slate-300');
+                    mainConsole.appendChild(div);
+                    mainConsole.scrollTop = mainConsole.scrollHeight;
+                }
+
+                // 2. Boundary Generator Console
+                const bgConsole = document.getElementById('bg-log-console');
+                if (bgConsole) {
+                    const div = document.createElement('div');
+                    div.textContent = data.message;
+                    div.classList.add('mb-1', 'text-brand-300'); // Slightly different color
+                    bgConsole.appendChild(div);
+                    bgConsole.scrollTop = bgConsole.scrollHeight;
+                }
+            }
+        };
+
+        let mapInstance = null;
+        function initMap(geojson) {
+            if (mapInstance) {
+                mapInstance.remove(); // Reset map
+            }
+
+            // Wait for div to be visible
+            setTimeout(() => {
+                mapInstance = L.map('boundary-map').setView([-6.200000, 106.816666], 13); // Default Jakarta
+
+                L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
+                    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>',
+                    subdomains: 'abcd',
+                    maxZoom: 20
+                }).addTo(mapInstance);
+
+                if (geojson) {
+                    const layer = L.geoJSON(geojson, {
+                        style: function (feature) {
+                            return feature.properties.style || { color: "#3b82f6", weight: 2 };
+                        },
+                        pointToLayer: function (feature, latlng) {
+                            if (feature.properties.type === 'HOMEPASS') {
+                                return L.circleMarker(latlng, {
+                                    radius: 4,
+                                    fillColor: "#10b981",
+                                    color: "#000",
+                                    weight: 1,
+                                    opacity: 1,
+                                    fillOpacity: 0.8
+                                });
+                            }
+                            return L.marker(latlng);
+                        },
+                        onEachFeature: function (feature, layer) {
+                            if (feature.properties && feature.properties.name) {
+                                layer.bindPopup(feature.properties.name);
+                            }
+                        }
+                    }).addTo(mapInstance);
+
+                    try {
+                        mapInstance.fitBounds(layer.getBounds());
+                    } catch (e) { console.log("Map bounds error", e); }
+                }
+            }, 100);
+        }
+        function downloadBoundaries() {
+            if (currentBgToken) window.location.href = `/download_boundaries/${currentBgToken}`;
+        }
+
+        // --- SETTINGS ---
+        function openSettings() {
+            document.getElementById('settingsModal').classList.remove('hidden');
+        }
+
+        function closeSettings() {
+            document.getElementById('settingsModal').classList.add('hidden');
+        }
+
+        async function saveSettings() {
+            const key = document.getElementById('settingsGeminiKey').value.trim();
+            if (!key) { alert('Please enter an API Key'); return; }
+
+            try {
+                const res = await fetch('/api/settings', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ gemini_api_key: key })
+                });
+                const data = await res.json();
+                if (data.success) {
+                    alert('Settings saved! Please restart the app/server for changes to take full effect.');
+                    closeSettings();
+                    // Optionally reload page to update state
+                    location.reload();
+                } else {
+                    alert('Error: ' + data.error);
+                }
+            } catch (e) {
+                alert('Error saving settings: ' + e.message);
+            }
+        }
+    </script>
+</body>
+
+</html>

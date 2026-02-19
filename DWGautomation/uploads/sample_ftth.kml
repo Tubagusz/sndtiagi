@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>FTTH Sample Network</name>
+    <description>Sample FTTH network for testing</description>
+    
+    <Folder>
+      <name>OLT</name>
+      <Placemark>
+        <name>OLT-01 Central</name>
+        <description>Optical Line Terminal utama</description>
+        <Point>
+          <coordinates>106.845599,-6.208744,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    
+    <Folder>
+      <name>ODC</name>
+      <Placemark>
+        <name>ODC-01</name>
+        <description>Optical Distribution Cabinet zona Barat</description>
+        <Point>
+          <coordinates>106.842100,-6.207500,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>ODC-02</name>
+        <description>Optical Distribution Cabinet zona Timur</description>
+        <Point>
+          <coordinates>106.849200,-6.209800,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    
+    <Folder>
+      <name>ODP</name>
+      <Placemark>
+        <name>ODP-01</name>
+        <description>Optical Distribution Point</description>
+        <Point>
+          <coordinates>106.841200,-6.206800,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>ODP-02</name>
+        <description>Optical Distribution Point</description>
+        <Point>
+          <coordinates>106.843500,-6.207200,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>ODP-03</name>
+        <description>Optical Distribution Point</description>
+        <Point>
+          <coordinates>106.848000,-6.209200,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>ODP-04</name>
+        <description>Optical Distribution Point</description>
+        <Point>
+          <coordinates>106.850500,-6.210500,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    
+    <Folder>
+      <name>TIANG</name>
+      <Placemark>
+        <name>TG-01</name>
+        <Point><coordinates>106.844800,-6.208200,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>TG-02</name>
+        <Point><coordinates>106.844200,-6.207900,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>TG-03</name>
+        <Point><coordinates>106.843600,-6.207600,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>TG-04</name>
+        <Point><coordinates>106.843000,-6.207300,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>TG-05</name>
+        <Point><coordinates>106.846200,-6.208900,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>TG-06</name>
+        <Point><coordinates>106.847100,-6.209100,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>TG-07</name>
+        <Point><coordinates>106.848500,-6.209500,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>TG-08</name>
+        <Point><coordinates>106.849600,-6.210000,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>TG-09</name>
+        <Point><coordinates>106.841800,-6.206500,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>TG-10</name>
+        <Point><coordinates>106.841500,-6.207000,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+    
+    <Folder>
+      <name>KABEL FEEDER</name>
+      <Placemark>
+        <name>Feeder OLT-ODC01</name>
+        <description>Kabel feeder utama</description>
+        <LineString>
+          <coordinates>
+            106.845599,-6.208744,0
+            106.844800,-6.208200,0
+            106.844200,-6.207900,0
+            106.843600,-6.207600,0
+            106.843000,-6.207300,0
+            106.842100,-6.207500,0
+          </coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>Feeder OLT-ODC02</name>
+        <description>Kabel feeder ke zona timur</description>
+        <LineString>
+          <coordinates>
+            106.845599,-6.208744,0
+            106.846200,-6.208900,0
+            106.847100,-6.209100,0
+            106.848500,-6.209500,0
+            106.849200,-6.209800,0
+          </coordinates>
+        </LineString>
+      </Placemark>
+    </Folder>
+    
+    <Folder>
+      <name>KABEL DISTRIBUSI</name>
+      <Placemark>
+        <name>Distribusi ODC01-ODP01</name>
+        <description>Kabel distribusi dari ODC-01</description>
+        <LineString>
+          <coordinates>
+            106.842100,-6.207500,0
+            106.841800,-6.206500,0
+            106.841500,-6.207000,0
+            106.841200,-6.206800,0
+          </coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>Distribusi ODC01-ODP02</name>
+        <description>Kabel distribusi dari ODC-01</description>
+        <LineString>
+          <coordinates>
+            106.842100,-6.207500,0
+            106.843000,-6.207300,0
+            106.843500,-6.207200,0
+          </coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>Distribusi ODC02-ODP03</name>
+        <description>Kabel distribusi dari ODC-02</description>
+        <LineString>
+          <coordinates>
+            106.849200,-6.209800,0
+            106.848500,-6.209500,0
+            106.848000,-6.209200,0
+          </coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>Distribusi ODC02-ODP04</name>
+        <description>Kabel distribusi dari ODC-02</description>
+        <LineString>
+          <coordinates>
+            106.849200,-6.209800,0
+            106.849600,-6.210000,0
+            106.850500,-6.210500,0
+          </coordinates>
+        </LineString>
+      </Placemark>
+    </Folder>
+    
+  </Document>
+</kml>

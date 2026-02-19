@@ -1,0 +1,117 @@
+{
+    "recognition_patterns": {
+        "tiang": [
+            "tiang",
+            "pole",
+            "tg",
+            "p-"
+        ],
+        "odp": [
+            "odp",
+            "optical distribution point",
+            "fd",
+            "fat"
+        ],
+        "odc": [
+            "odc",
+            "optical distribution cabinet"
+        ],
+        "olt": [
+            "olt",
+            "optical line terminal"
+        ],
+        "closure": [
+            "closure",
+            "joint",
+            "sambungan",
+            "splice"
+        ],
+        "otp": [
+            "otp",
+            "ont",
+            "onu",
+            "roset"
+        ],
+        "kabel_feeder": [
+            "kabel",
+            "cable",
+            "feeder"
+        ],
+        "kabel_distribusi": [
+            "distribusi",
+            "dist",
+            "drop"
+        ]
+    },
+    "layers": {
+        "TIANG": {
+            "color": 4,
+            "linetype": "Continuous"
+        },
+        "KABEL_FEEDER": {
+            "color": 1,
+            "linetype": "Continuous"
+        },
+        "KABEL_DISTRIBUSI": {
+            "color": 5,
+            "linetype": "Continuous"
+        },
+        "ODP": {
+            "color": 3,
+            "linetype": "Continuous"
+        },
+        "ODC": {
+            "color": 2,
+            "linetype": "Continuous"
+        },
+        "OLT": {
+            "color": 6,
+            "linetype": "Continuous"
+        },
+        "HOMEPASS_POINT": {
+            "color": 6,
+            "linetype": "Continuous"
+        },
+        "LABEL": {
+            "color": 7,
+            "linetype": "Continuous"
+        },
+        "AREA_COVERAGE": {
+            "color": 8,
+            "linetype": "Continuous"
+        },
+        "TITLE_BLOCK": {
+            "color": 7,
+            "linetype": "Continuous"
+        },
+        "BOUNDARY": {
+            "color": 8,
+            "linetype": "DASHED"
+        },
+        "BOUNDARY_FAT": {
+            "color": 2,
+            "linetype": "DASHED"
+        },
+        "FDT": {
+            "color": 1,
+            "linetype": "Continuous"
+        },
+        "ODP_16_PORT": {
+            "color": 6,
+            "linetype": "Continuous"
+        },
+        "FO_FEEDER": {
+            "color": 5,
+            "linetype": "Continuous"
+        }
+    },
+    "block_mapping": {
+        "tiang": "TIANG",
+        "odp": "ODP",
+        "odc": "ODC",
+        "olt": "OLT",
+        "closure": "CLOSURE",
+        "otp": "OTP",
+        "homepass": "HOMEPASS"
+    }
+}

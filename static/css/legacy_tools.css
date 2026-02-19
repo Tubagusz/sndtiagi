@@ -1,0 +1,106 @@
+/* Legacy Tools CSS - Restored from index.html */
+
+/* Calculation Fields */
+.calc-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 12px;
+}
+
+.calc-field label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #94a3b8; /* slate-400 */
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+}
+
+.calc-field input,
+.calc-field select {
+    padding: 10px 14px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    color: #e2e8f0; /* slate-200 */
+    font-size: 14px;
+    font-family: inherit;
+    transition: border-color 0.2s ease;
+    outline: none;
+    width: 100%;
+}
+
+.calc-field input:focus,
+.calc-field select:focus {
+    border-color: #38bdf8; /* sky-400 */
+    box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.15);
+}
+
+.calc-field select option {
+    background: #0f172a; /* slate-900 */
+    color: #e2e8f0;
+}
+
+/* Upload Zone (Legacy Style adaptation) */
+.legacy-upload-zone {
+    padding: 32px;
+    text-align: center;
+    border: 2px dashed rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.02);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.legacy-upload-zone:hover {
+    border-color: #38bdf8;
+    background: rgba(56, 189, 248, 0.05);
+}
+
+/* Buttons */
+.btn-legacy {
+    padding: 10px 20px;
+    background: linear-gradient(135deg, #0ea5e9, #3b82f6);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.btn-legacy:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(14, 165, 233, 0.3);
+}
+
+.btn-legacy.green {
+    background: linear-gradient(135deg, #22c55e, #16a34a);
+}
+
+.btn-legacy.green:hover {
+    box-shadow: 0 4px 12px rgba(34, 197, 94, 0.3);
+}
+
+/* Specific Tool Layouts */
+.grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.grid-3 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 16px;
+}
+
+@media (max-width: 768px) {
+    .grid-2, .grid-3 {
+        grid-template-columns: 1fr;
+    }
+}

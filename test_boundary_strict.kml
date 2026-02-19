@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+<name>Homepass Boundaries</name>
+  <Style id="polyStyle">
+    <LineStyle><color>ff0000ff</color><width>2</width></LineStyle>
+    <PolyStyle><color>4d0000ff</color></PolyStyle>
+  </Style>
+  <Style id="hpStyle">
+    <IconStyle>
+      <color>ff00ff00</color>
+      <scale>0.8</scale>
+      <Icon><href>http://maps.google.com/mapfiles/kml/shapes/homegardenbusiness.png</href></Icon>
+    </IconStyle>
+  </Style>
+<Folder><name>Boundaries</name>
+<Folder><name>Boundary 1</name>
+<Placemark><name>Area</name><styleUrl>#polyStyle</styleUrl><Polygon><outerBoundaryIs><LinearRing><coordinates>105.999,-6.0,0 106.002,-6.0,0 106.0005,-5.997,0 105.999,-6.0,0</coordinates></LinearRing></outerBoundaryIs></Polygon></Placemark>
+<Placemark><name>HP1</name><styleUrl>#hpStyle</styleUrl><Point><coordinates>106.0,-5.999,0</coordinates></Point></Placemark>
+</Folder>
+</Folder></Document></kml>

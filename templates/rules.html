@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FTTH Automation - Rule Manager</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography,aspect-ratio,line-clamp"></script>
+    <!-- CodeMirror for JSON Editing -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.2/codemirror.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.2/theme/dracula.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.2/codemirror.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.2/mode/javascript/javascript.min.js"></script>
+
+    <style>
+        .CodeMirror {
+            height: 600px;
+            font-size: 14px;
+            border-radius: 0.5rem;
+        }
+    </style>
+</head>
+
+<body class="bg-slate-900 text-white min-h-screen font-sans">
+
+    <div class="flex h-screen overflow-hidden">
+
+        <!-- Sidebar -->
+        <aside class="w-64 bg-slate-800 border-r border-slate-700 flex-shrink-0 flex flex-col">
+            <div class="h-16 flex items-center px-6 border-b border-slate-700">
+                <a href="/"
+                    class="text-xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-cyan-400 to-blue-500">
+                    KML<span class="text-white">Tools</span>
+                </a>
+            </div>
+
+            <div class="p-4">
+                <h3 class="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-4">Template Library</h3>
+
+                <div class="space-y-1" id="template-list">
+                    <!-- Templates will be loaded here -->
+                    <div class="text-sm text-slate-500 text-center py-4">Loading...</div>
+                </div>
+            </div>
+
+            <div class="mt-auto p-4 border-t border-slate-700">
+                <a href="/" class="flex items-center text-slate-400 hover:text-white transition">
+                    <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M10 19l-7-7m0 0l7-7m-7 7h18"></path>
+                    </svg>
+                    Back to Dashboard
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="flex-1 flex flex-col overflow-hidden">
+            <!-- Toolbar -->
+            <header class="h-16 bg-slate-800 border-b border-slate-700 flex items-center justify-between px-6">
+                <div class="flex items-center">
+                    <h1 class="text-lg font-bold text-white mr-4">Rule Configuration</h1>
+                    <span class="px-2 py-0.5 rounded text-xs bg-slate-700 text-slate-300"
+                        id="current-template-lbl">Default</span>
+                </div>
+
+                <div class="flex space-x-3">
+                    <button onclick="saveAsTemplate()"
+                        class="px-3 py-1.5 bg-slate-700 hover:bg-slate-600 text-white text-sm rounded transition border border-slate-600">
+                        <span class="mr-1">💾</span> Save as Template
+                    </button>
+                    <button onclick="saveRules()"
+                        class="px-4 py-1.5 bg-cyan-600 hover:bg-cyan-500 text-white font-bold text-sm rounded shadow-lg shadow-cyan-500/30 transition">
+                        Apply & Save Rules
+                    </button>
+                </div>
+            </header>
+
+            <!-- Editor -->
+            <div class="flex-1 overflow-auto p-6 bg-slate-900">
+                <div class="max-w-5xl mx-auto">
+                    <div id="status-msg" class="mb-4 hidden p-3 rounded-lg border"></div>
+
+                    <div class="border border-slate-600 rounded-lg overflow-hidden shadow-2xl">
+                        <textarea id="json-editor">{{ rules|safe }}</textarea>
+                    </div>
+
+                    <!-- Help -->
+                    <div class="mt-8 grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="bg-slate-800 p-4 rounded-lg border border-slate-700">
+                            <h3 class="font-bold text-cyan-400 mb-2 text-sm">Recognition Patterns</h3>
+                            <p class="text-xs text-slate-300">
+                                Map keywords to component types. Parsing is case-insensitive.
+                                <br>Example: <code>"odp": ["odp", "fat", "my-custom-box"]</code>
+                            </p>
+                        </div>
+                        <div class="bg-slate-800 p-4 rounded-lg border border-slate-700">
+                            <h3 class="font-bold text-cyan-400 mb-2 text-sm">Layers & Colors (ACI)</h3>
+                            <p class="text-xs text-slate-300">
+                                1=Red, 2=Yellow, 3=Green, 4=Cyan, 5=Blue, 6=Magenta, 7=White, 8=Gray, 9=LightGray
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        // Init Editor
+        var editor = CodeMirror.fromTextArea(document.getElementById("json-editor"), {
+            lineNumbers: true,
+            mode: "application/json",
+            theme: "dracula",
+            viewportMargin: Infinity,
+            matchBrackets: true,
+            autoCloseBrackets: true
+        });
+
+        // Load Templates
+        async function loadTemplateList() {
+            const container = document.getElementById('template-list');
+            try {
+                const res = await fetch('/api/templates');
+                const templates = await res.json();
+
+                container.innerHTML = '';
+
+                // Group by type
+                const system = templates.filter(t => t.type === 'system');
+                const user = templates.filter(t => t.type === 'user');
+
+                // System Templates
+                if (system.length > 0) {
+                    const group = document.createElement('div');
+                    group.innerHTML = `<div class="text-[10px] font-bold text-slate-500 uppercase px-2 mb-1 mt-2">System Presets</div>`;
+                    system.forEach(t => {
+                        const el = createTemplateItem(t);
+                        group.appendChild(el);
+                    });
+                    container.appendChild(group);
+                }
+
+                // User Templates
+                if (user.length > 0) {
+                    const group = document.createElement('div');
+                    group.innerHTML = `<div class="text-[10px] font-bold text-slate-500 uppercase px-2 mb-1 mt-4">My Templates</div>`;
+                    user.forEach(t => {
+                        const el = createTemplateItem(t);
+                        group.appendChild(el);
+                    });
+                    container.appendChild(group);
+                } else {
+                    container.innerHTML += `<div class="text-xs text-slate-600 px-2 mt-4">No saved templates</div>`;
+                }
+
+            } catch (e) {
+                container.innerHTML = `<div class="text-red-400 text-xs p-2">Failed to load templates</div>`;
+            }
+        }
+
+        function createTemplateItem(t) {
+            const div = document.createElement('div');
+            div.className = 'flex items-center justify-between px-3 py-2 rounded cursor-pointer hover:bg-slate-700 group transition';
+            div.onclick = () => loadTemplate(t.id, t.name);
+
+            div.innerHTML = `
+                <div class="flex items-center">
+                    <span class="w-2 h-2 rounded-full ${t.type === 'system' ? 'bg-cyan-500' : 'bg-purple-500'} mr-2"></span>
+                    <span class="text-sm text-slate-300 group-hover:text-white">${t.name}</span>
+                </div>
+                ${t.type === 'user' ? `<button onclick="event.stopPropagation(); deleteTemplate('${t.id}')" class="text-slate-500 hover:text-red-400 opacity-0 group-hover:opacity-100 px-1">×</button>` : ''}
+            `;
+            return div;
+        }
+
+        async function loadTemplate(id, name) {
+            if (!confirm(`Load template "${name}"? Unsaved changes will be lost.`)) return;
+
+            try {
+                const res = await fetch(`/api/templates/${id}/load`, { method: 'POST' });
+                const data = await res.json();
+
+                if (data.success) {
+                    editor.setValue(JSON.stringify(data.rules, null, 4));
+                    document.getElementById('current-template-lbl').innerText = name;
+                    showMessage('Template loaded successfully', 'success');
+                } else {
+                    showMessage(data.error || 'Failed to load', 'error');
+                }
+            } catch (e) {
+                showMessage(e.message, 'error');
+            }
+        }
+
+        async function saveAsTemplate() {
+            const name = prompt("Enter template name:");
+            if (!name) return;
+
+            try {
+                const rules = JSON.parse(editor.getValue());
+                const res = await fetch('/api/templates', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ name, rules })
+                });
+                const data = await res.json();
+
+                if (data.success) {
+                    showMessage('Template saved!', 'success');
+                    loadTemplateList(); // Refresh list
+                } else {
+                    showMessage(data.error, 'error');
+                }
+            } catch (e) {
+                showMessage('Invalid JSON or error saving: ' + e.message, 'error');
+            }
+        }
+
+        async function deleteTemplate(id) {
+            if (!confirm("Delete this template?")) return;
+
+            try {
+                const res = await fetch(`/api/templates/${id}`, { method: 'DELETE' });
+                const data = await res.json();
+                if (data.success) {
+                    loadTemplateList();
+                } else {
+                    showMessage(data.error, 'error');
+                }
+            } catch (e) { showMessage(e.message, 'error'); }
+        }
+
+        async function saveRules() {
+            try {
+                const rules = JSON.parse(editor.getValue());
+                const res = await fetch('/api/rules', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(rules)
+                });
+                const data = await res.json();
+                if (data.success) {
+                    showMessage('Rules applied and saved to current session!', 'success');
+                } else {
+                    showMessage(data.error, 'error');
+                }
+            } catch (e) {
+                showMessage('Invalid JSON: ' + e.message, 'error');
+            }
+        }
+
+        function showMessage(msg, type) {
+            const el = document.getElementById('status-msg');
+            el.classList.remove('hidden', 'bg-red-500/20', 'text-red-300', 'border-red-500/50', 'bg-green-500/20', 'text-green-300', 'border-green-500/50');
+            el.innerHTML = msg;
+
+            if (type === 'error') {
+                el.classList.add('bg-red-500/20', 'text-red-300', 'border-red-500/50');
+            } else {
+                el.classList.add('bg-green-500/20', 'text-green-300', 'border-green-500/50');
+            }
+            el.classList.remove('hidden');
+            setTimeout(() => el.classList.add('hidden'), 3000);
+        }
+
+        // Initial Load
+        loadTemplateList();
+    </script>
+</body>
+
+</html>
